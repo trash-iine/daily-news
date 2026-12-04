@@ -4,7 +4,7 @@
   "year": 2027,
   "name": "ITCS 2027",
   "createdOn": "2026-11-11",
-  "updatedAt": "2026-12-01T10:14:39.347Z",
+  "updatedAt": "2026-12-04T10:56:14.407Z",
   "papers": [
     {
       "title": "Enforcing Demographic Coherence: A Harms Aware Framework for Reasoning about Private Data Release",
@@ -212,6 +212,27 @@
         "method": "提案手法は、ランダムな隣接ノードを返すクエリを用いて、$\text{induced-}H$-freenessをテストするもので、クエリ数はポリノミアルに$1/\text{ε}$に依存し、頂点数$n$には依存しない。これにより、従来の方法よりも効率的に問題を解決できる。",
         "result": "この手法により、クエリ数は$\text{ε}^{-O_H(1)}$となり、従来の$\text{poly}(\text{log} n)$のクエリ保証を上回る成果を得た。",
         "topic": "外部平面グラフにおける誘導グラフの自由性のテスト手法の提案"
+      }
+    },
+    {
+      "title": "Feasible Proofs of the Lovász Local Lemma",
+      "authors": [
+        "Om Swostik Mishra",
+        "Dimitrios Tsintsilidas"
+      ],
+      "arxivId": "2612.04782",
+      "arxivFoundOn": "2026-12-04",
+      "score": 2,
+      "matchedKeywords": [
+        "polynomial-time"
+      ],
+      "via": "arxiv-comment",
+      "summary": "**技術と問題** 制約付き算術におけるLovász Local Lemma (LLL) の実現可能な証明の研究\n\n**問題** 本論文は、条件付き確率が効率的に計算可能な場合におけるLLLの証明を形式化し、Lêの未解決問題を解決することを目指している。特に、$k$-CNF式から派生するような事例に焦点を当てている。\n\n**手法** 提案手法では、標準的なLLL条件の下でMoser-Tardos定理を$\text{APC}_1$理論に形式化し、LLLの良い割り当て探索問題を$\text{LossyCode}$の単一インスタンスに多対一で決定論的に還元する。さらに、指標回路によってのみ与えられる悪事象に対しては、Jeřábekのハッシュによる近似カウントを用いて一般的なMoser-Tardos定理を$\text{APC}_2$に形式化する。\n\n**結果** この研究により、確率的、決定論的、並列的なLLLの形式の証明理論的比較が得られ、スラック（余裕）やアルゴリズムの構造が必要な理論の強度に与える影響が示された。",
+      "summaryStruct": {
+        "problem": "本論文は、条件付き確率が効率的に計算可能な場合におけるLLLの証明を形式化し、Lêの未解決問題を解決することを目指している。特に、$k$-CNF式から派生するような事例に焦点を当てている。",
+        "method": "提案手法では、標準的なLLL条件の下でMoser-Tardos定理を$\text{APC}_1$理論に形式化し、LLLの良い割り当て探索問題を$\text{LossyCode}$の単一インスタンスに多対一で決定論的に還元する。さらに、指標回路によってのみ与えられる悪事象に対しては、Jeřábekのハッシュによる近似カウントを用いて一般的なMoser-Tardos定理を$\text{APC}_2$に形式化する。",
+        "result": "この研究により、確率的、決定論的、並列的なLLLの形式の証明理論的比較が得られ、スラック（余裕）やアルゴリズムの構造が必要な理論の強度に与える影響が示された。",
+        "topic": "制約付き算術におけるLovász Local Lemma (LLL) の実現可能な証明の研究"
       }
     }
   ]
