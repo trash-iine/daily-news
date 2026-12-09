@@ -4,7 +4,7 @@
   "year": 2026,
   "name": "FOCS 2026",
   "createdOn": "2026-10-23",
-  "updatedAt": "2026-12-05T03:13:15.551Z",
+  "updatedAt": "2026-12-09T06:13:26.342Z",
   "papers": [
     {
       "title": "$\\tilde{O}(1)$-Depth Parallel Reachability Faster than Transitive Closure",
@@ -2957,10 +2957,21 @@
         "Paul W. Goldberg",
         "Alexandros Hollender"
       ],
-      "score": 0,
-      "matchedKeywords": [],
+      "score": 4,
+      "matchedKeywords": [
+        "polynomial-time"
+      ],
       "via": "accepted-list",
-      "lastCheckedOn": "2026-12-05"
+      "lastCheckedOn": "2026-12-05",
+      "arxivId": "2612.13114",
+      "arxivFoundOn": "2026-12-09",
+      "summary": "**技術と問題** バイマトリックスゲームにおけるナッシュ均衡計算の難易度に関する研究\n\n**問題** ナッシュ均衡の計算問題はPPAD完全であるが、ユニークな均衡を持つバイマトリックスゲームに対してはこの結果が適用されない。これに対する計算の難易度を明らかにすることが目的である。\n\n**手法** 本研究では、ユニークな解を持つEnd-of-Line問題と同等の難易度を持つことを示し、ナッシュ均衡計算がUPPAD完全であることを証明した。これにより、特定の暗号的仮定の下で問題が難しいことが確立された。\n\n**結果** ナッシュ均衡計算はユニークな解を持つバイマトリックスゲームにおいても、Unique Sink OrientationsやP行列線形補完問題と同様に難しいことが示された。",
+      "summaryStruct": {
+        "problem": "ナッシュ均衡の計算問題はPPAD完全であるが、ユニークな均衡を持つバイマトリックスゲームに対してはこの結果が適用されない。これに対する計算の難易度を明らかにすることが目的である。",
+        "method": "本研究では、ユニークな解を持つEnd-of-Line問題と同等の難易度を持つことを示し、ナッシュ均衡計算がUPPAD完全であることを証明した。これにより、特定の暗号的仮定の下で問題が難しいことが確立された。",
+        "result": "ナッシュ均衡計算はユニークな解を持つバイマトリックスゲームにおいても、Unique Sink OrientationsやP行列線形補完問題と同様に難しいことが示された。",
+        "topic": "バイマトリックスゲームにおけるナッシュ均衡計算の難易度に関する研究"
+      }
     },
     {
       "title": "The edge of the asymptotic spectrum of tensors",

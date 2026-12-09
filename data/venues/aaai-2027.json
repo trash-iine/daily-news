@@ -1,0 +1,58 @@
+{
+  "slug": "aaai-2027",
+  "venue": "AAAI",
+  "year": 2027,
+  "name": "AAAI 2027",
+  "createdOn": "2026-12-09",
+  "updatedAt": "2026-12-09T06:13:26.344Z",
+  "papers": [
+    {
+      "title": "NeuralSkeleton: Generative Skeleton Prediction for Heuristic Rectilinear Steiner Minimum Arborescence Construction",
+      "authors": [
+        "Zhiping Jin",
+        "Biao Liu",
+        "Qi Xu",
+        "+2"
+      ],
+      "arxivId": "2612.13547",
+      "arxivFoundOn": "2026-12-09",
+      "score": 12,
+      "matchedKeywords": [
+        "heuristic"
+      ],
+      "via": "arxiv-comment",
+      "summary": "**技術と問題** ニューラルネットワークを用いた直交スティーナー最小アーボレッセンス (RSMA) の構築手法\n\n**問題** RSMAの構築は現代のチップ設計において重要ですが、従来の正確な手法は実行時間が長く、ヒューリスティック手法は局所最適に陥りやすいという課題があります。\n\n**手法** 本論文では、RSMAのスケルトンを接続ヒートマップとして表現し、ピンネットを入力とする生成モデルを訓練することで、ヒートマップを予測します。予測されたヒートマップからルーティングアンカーを抽出し、ヒューリスティックな精緻化プロセスを通じてRSMAを構築します。\n\n**結果** 実験により、NeuralSkeletonは既存のヒューリスティックアルゴリズムに比べて総配線長で大幅に優れ、最適解からの平均ギャップはわずか0.35%に達しました。",
+      "summaryStruct": {
+        "problem": "RSMAの構築は現代のチップ設計において重要ですが、従来の正確な手法は実行時間が長く、ヒューリスティック手法は局所最適に陥りやすいという課題があります。",
+        "method": "本論文では、RSMAのスケルトンを接続ヒートマップとして表現し、ピンネットを入力とする生成モデルを訓練することで、ヒートマップを予測します。予測されたヒートマップからルーティングアンカーを抽出し、ヒューリスティックな精緻化プロセスを通じてRSMAを構築します。",
+        "result": "実験により、NeuralSkeletonは既存のヒューリスティックアルゴリズムに比べて総配線長で大幅に優れ、最適解からの平均ギャップはわずか0.35%に達しました。",
+        "topic": "ニューラルネットワークを用いた直交スティーナー最小アーボレッセンス (RSMA) の構築手法"
+      }
+    },
+    {
+      "title": "Learning Which Mistakes Matter: Topology- and Repair-Aware Neural Large Neighborhood Search for Mixed-Integer Programming",
+      "authors": [
+        "Bojun Du",
+        "Dailin Wu",
+        "Hongyang Jia",
+        "+3"
+      ],
+      "arxivId": "2612.13129",
+      "arxivFoundOn": "2026-12-09",
+      "score": 23,
+      "matchedKeywords": [
+        "integer programming",
+        "mixed-integer"
+      ],
+      "via": "arxiv-comment",
+      "summary": "**技術と問題** 大規模近傍探索 (LNS) における混合整数プログラミング (MIP) の解法改善\n\n**問題** 従来の神経ネットワークベースのLNS手法は、グラフの全体的な依存関係や変数選択エラーの修復結果の不均一性を考慮していないため、効果的な破壊ポリシーの学習が難しいという課題がある。\n\n**手法** TRAIL-LNSは、変数-制約グラフから得られる持続的ホモロジー記述子を用いて、長距離の接続性やコンポーネントの統合パターンを捉えることで、局所的なメッセージパッシングを補完し、修復に配慮したスコアを学習することで、誤りの影響を軽減する。\n\n**結果** TRAIL-LNSは、Set Covering、CFLP、MIPLIBの各問題において、評価された手法の中で最も低い平均最終ギャップを達成し、MIPLIBではギャップを3.62%から1.82%に削減し、1%のギャップに達するまでの平均時間をLNS-GNNに対して17.9%短縮した。",
+      "summaryStruct": {
+        "problem": "従来の神経ネットワークベースのLNS手法は、グラフの全体的な依存関係や変数選択エラーの修復結果の不均一性を考慮していないため、効果的な破壊ポリシーの学習が難しいという課題がある。",
+        "method": "TRAIL-LNSは、変数-制約グラフから得られる持続的ホモロジー記述子を用いて、長距離の接続性やコンポーネントの統合パターンを捉えることで、局所的なメッセージパッシングを補完し、修復に配慮したスコアを学習することで、誤りの影響を軽減する。",
+        "result": "TRAIL-LNSは、Set Covering、CFLP、MIPLIBの各問題において、評価された手法の中で最も低い平均最終ギャップを達成し、MIPLIBではギャップを3.62%から1.82%に削減し、1%のギャップに達するまでの平均時間をLNS-GNNに対して17.9%短縮した。",
+        "topic": "大規模近傍探索 (LNS) における混合整数プログラミング (MIP) の解法改善"
+      }
+    }
+  ],
+  "gated": true
+}
