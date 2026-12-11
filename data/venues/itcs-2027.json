@@ -4,7 +4,7 @@
   "year": 2027,
   "name": "ITCS 2027",
   "createdOn": "2026-11-11",
-  "updatedAt": "2026-12-10T10:01:25.042Z",
+  "updatedAt": "2026-12-11T11:16:11.088Z",
   "papers": [
     {
       "title": "Enforcing Demographic Coherence: A Harms Aware Framework for Reasoning about Private Data Release",
@@ -464,6 +464,27 @@
         "method": "本研究では、オンラインネットワーク設計と代数的コーディング理論との新しい関連性を用いて、競争比の下限を示す。具体的には、隠れた低次多項式を用いてリクエストをエンコードし、過去の評価が未来の評価について何も明らかにしないことを示すことで、安価に再利用可能な決定を行うことができないことを証明する。",
         "result": "競争比に対する下限として、$\text{exp}(\tilde{Ω}(\text{√log} n))$ を示し、これは無作為化アルゴリズムに対しても成り立つ。",
         "topic": "オンライン環境における指向スティーナーネットワーク (DSN) 問題の競争比の下限を示す研究"
+      }
+    },
+    {
+      "title": "Generalized Range Avoidance, Collision Avoidance, and Reductions",
+      "authors": [
+        "Jiatu Li",
+        "Tianqi Yang"
+      ],
+      "arxivId": "2612.15900",
+      "arxivFoundOn": "2026-12-11",
+      "score": 2,
+      "matchedKeywords": [
+        "polynomial-time"
+      ],
+      "via": "arxiv-comment",
+      "summary": "**技術と問題** 衝突回避問題 (CollisionAvoid) と範囲回避問題 (Avoid) の間の還元性の研究\n\n**問題** 衝突回避問題は、与えられた回路の範囲外の文字列を見つけることを目的としています。この論文では、CollisionAvoid と Avoid の間の還元性に関する未解決の問題に答えています。\n\n**手法** 提案手法は、CollisionAvoid から Avoid への FP (多項式時間計算可能) 還元を示すことです。これにより、標準的な暗号的仮定の下で、特定の条件を満たす還元が存在しないことを証明します。\n\n**結果** 得られた結果として、任意の約束問題が CollisionAvoid に多項式時間で適応的に還元可能であれば、特定の計算時間クラスに属することが示されました。また、任意の定数率のゼロエラー分散器の構成も行われました。",
+      "summaryStruct": {
+        "problem": "衝突回避問題は、与えられた回路の範囲外の文字列を見つけることを目的としています。この論文では、CollisionAvoid と Avoid の間の還元性に関する未解決の問題に答えています。",
+        "method": "提案手法は、CollisionAvoid から Avoid への FP (多項式時間計算可能) 還元を示すことです。これにより、標準的な暗号的仮定の下で、特定の条件を満たす還元が存在しないことを証明します。",
+        "result": "得られた結果として、任意の約束問題が CollisionAvoid に多項式時間で適応的に還元可能であれば、特定の計算時間クラスに属することが示されました。また、任意の定数率のゼロエラー分散器の構成も行われました。",
+        "topic": "衝突回避問題 (CollisionAvoid) と範囲回避問題 (Avoid) の間の還元性の研究"
       }
     }
   ]
