@@ -1,0 +1,32 @@
+{
+  "slug": "ppsn-2026",
+  "venue": "PPSN",
+  "year": 2026,
+  "name": "PPSN 2026",
+  "createdOn": "2026-12-18",
+  "updatedAt": "2026-12-18T01:16:53.853Z",
+  "papers": [
+    {
+      "title": "SPEA2$^+$: Improved Density Estimation in SPEA2 with Provable Runtime Guarantees",
+      "authors": [
+        "Duc-Cuong Dang",
+        "Andre Opris",
+        "Dirk Sudholt"
+      ],
+      "arxivId": "2606.12382",
+      "arxivFoundOn": "2026-12-18",
+      "score": 8,
+      "matchedKeywords": [
+        "evolutionary algorithm"
+      ],
+      "via": "arxiv-comment",
+      "summary": "**技術と問題** 多目的最適化問題を解決するための進化的アルゴリズム SPEA2 の理論的分析と改良手法の提案\n\n**問題** SPEA2 は多目的最適化において人気のあるアルゴリズムですが、支配解を扱うアルゴリズムの要素に関する理論的分析が不足しています。特に、OneTrapZeroTrap ベンチマークにおいて効率的にパレートフロントをカバーできない問題があります。\n\n**手法** 支配解の多様性を維持するために、全てのペア間距離を考慮する改良版 SPEA2$^+$ を提案します。これにより、フィットネス割り当てにおける信号が強化され、他のアルゴリズムと同等の性能が得られます。\n\n**結果** SPEA2$^+$ は OneTrapZeroTrap において他の著名なアルゴリズムと同様の性能保証を達成し、元の SPEA2 の性能を簡単な問題でも維持しました。",
+      "summaryStruct": {
+        "problem": "SPEA2 は多目的最適化において人気のあるアルゴリズムですが、支配解を扱うアルゴリズムの要素に関する理論的分析が不足しています。特に、OneTrapZeroTrap ベンチマークにおいて効率的にパレートフロントをカバーできない問題があります。",
+        "method": "支配解の多様性を維持するために、全てのペア間距離を考慮する改良版 SPEA2$^+$ を提案します。これにより、フィットネス割り当てにおける信号が強化され、他のアルゴリズムと同等の性能が得られます。",
+        "result": "SPEA2$^+$ は OneTrapZeroTrap において他の著名なアルゴリズムと同様の性能保証を達成し、元の SPEA2 の性能を簡単な問題でも維持しました。",
+        "topic": "多目的最適化問題を解決するための進化的アルゴリズム SPEA2 の理論的分析と改良手法の提案"
+      }
+    }
+  ]
+}
