@@ -4,7 +4,7 @@
   "year": 2026,
   "name": "ESA 2026",
   "createdOn": "2026-10-23",
-  "updatedAt": "2026-12-11T11:16:11.088Z",
+  "updatedAt": "2026-12-19T01:02:04.056Z",
   "papers": [
     {
       "title": "On the Assadi Liu Tarjan Auction Algorithm for Bipartite Matching: Simplification, Alternative Analysis, and Hard Instance",
@@ -135,6 +135,27 @@
         "method": "提案手法は、古典的なガライ-エドモンズ分解と平面性の制約、さらに四色定理を組み合わせたものである。このアプローチにより、各頂点が隣接する頂点の色と異なる色を持つように彩色できることを証明する。",
         "result": "この研究により、すべての平面グラフは4色でコンフリクトフリーに彩色できることが証明された。これは四色定理と同等の結果である。",
         "topic": "平面グラフのための4色によるコンフリクトフリー彩色手法の提案"
+      }
+    },
+    {
+      "title": "A dynamic $(1+\\varepsilon)$-spanner for disk intersection graphs",
+      "authors": [
+        "Sarita de Berg",
+        "Ivor van der Hoog",
+        "Eva Rotenberg",
+        "+2"
+      ],
+      "arxivId": "2604.25397",
+      "arxivFoundOn": "2026-12-19",
+      "score": 0,
+      "matchedKeywords": [],
+      "via": "arxiv-comment",
+      "summary": "**技術と問題** 動的な円の交差グラフにおける $(1+\beta)$-スパナーの維持\n\n**問題** 動的な円の集合に対して、効率的にスパナーを維持し、接続性クエリをサポートすることが課題です。特に、円の直径を制限することで、データ構造のサイズと更新時間を改善することを目指しています。\n\n**手法** 提案手法では、永続データ構造を用いて $(1+\beta)$-スパナーを動的に維持します。このアプローチにより、スパナーのサイズ、空間使用量、更新時間を効率的に管理できます。\n\n**結果** 得られたスパナーはサイズが $O(n \beta^{-2} \text{log} Ψ \text{log} (\beta^{-1}))$ であり、更新時間は $O( \frac{Ψ}{\beta} )^2 \text{log}^4 n \text{log}^2 Ψ \text{log}^2 (\beta^{-1})$ です。特に、定数の $\beta$ と $Ψ$ に対して、スパナーはほぼ線形のサイズと空間を使用し、ポリ対数的な更新時間を持ちます。",
+      "summaryStruct": {
+        "problem": "動的な円の集合に対して、効率的にスパナーを維持し、接続性クエリをサポートすることが課題です。特に、円の直径を制限することで、データ構造のサイズと更新時間を改善することを目指しています。",
+        "method": "提案手法では、永続データ構造を用いて $(1+\beta)$-スパナーを動的に維持します。このアプローチにより、スパナーのサイズ、空間使用量、更新時間を効率的に管理できます。",
+        "result": "得られたスパナーはサイズが $O(n \beta^{-2} \text{log} Ψ \text{log} (\beta^{-1}))$ であり、更新時間は $O( \frac{Ψ}{\beta} )^2 \text{log}^4 n \text{log}^2 Ψ \text{log}^2 (\beta^{-1})$ です。特に、定数の $\beta$ と $Ψ$ に対して、スパナーはほぼ線形のサイズと空間を使用し、ポリ対数的な更新時間を持ちます。",
+        "topic": "動的な円の交差グラフにおける $(1+\beta)$-スパナーの維持"
       }
     }
   ]
