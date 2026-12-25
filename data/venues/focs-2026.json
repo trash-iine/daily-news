@@ -4,7 +4,7 @@
   "year": 2026,
   "name": "FOCS 2026",
   "createdOn": "2026-10-23",
-  "updatedAt": "2026-12-19T01:02:04.057Z",
+  "updatedAt": "2026-12-25T02:05:00.712Z",
   "papers": [
     {
       "title": "$\\tilde{O}(1)$-Depth Parallel Reachability Faster than Transitive Closure",
@@ -81,7 +81,7 @@
       "score": 0,
       "matchedKeywords": [],
       "via": "accepted-list",
-      "lastCheckedOn": "2026-12-18"
+      "lastCheckedOn": "2026-12-25"
     },
     {
       "title": "A computational phase transition for learning-to-sample from Ising models",
@@ -113,7 +113,7 @@
       "score": 0,
       "matchedKeywords": [],
       "via": "accepted-list",
-      "lastCheckedOn": "2026-12-18"
+      "lastCheckedOn": "2026-12-25"
     },
     {
       "title": "A general framework for geometric problems: Low-dimensionality implies a PTAS",
@@ -125,7 +125,7 @@
       "score": 0,
       "matchedKeywords": [],
       "via": "accepted-list",
-      "lastCheckedOn": "2026-12-18"
+      "lastCheckedOn": "2026-12-25"
     },
     {
       "title": "A Lower Bound for Non-Commutative Circuits",
@@ -135,7 +135,7 @@
       "score": 0,
       "matchedKeywords": [],
       "via": "accepted-list",
-      "lastCheckedOn": "2026-12-18"
+      "lastCheckedOn": "2026-12-25"
     },
     {
       "title": "A Polynomial Coreset for Furthest Neighbor in Planar Metrics",
@@ -379,7 +379,7 @@
         "approximation algorithm"
       ],
       "via": "accepted-list",
-      "lastCheckedOn": "2026-12-18"
+      "lastCheckedOn": "2026-12-25"
     },
     {
       "title": "Approximate polymorphisms of predicates",
@@ -452,7 +452,7 @@
       "score": 0,
       "matchedKeywords": [],
       "via": "accepted-list",
-      "lastCheckedOn": "2026-12-18"
+      "lastCheckedOn": "2026-12-25"
     },
     {
       "title": "Approximation Algorithms for Matroid-Intersection Coloring with Applications to Rota’s Basis Conjecture",
@@ -466,7 +466,7 @@
       "score": 0,
       "matchedKeywords": [],
       "via": "accepted-list",
-      "lastCheckedOn": "2026-12-18"
+      "lastCheckedOn": "2026-12-25"
     },
     {
       "title": "Bellman-Ford in Almost-Linear Time for Dense Graphs",
@@ -565,7 +565,7 @@
       "score": 0,
       "matchedKeywords": [],
       "via": "accepted-list",
-      "lastCheckedOn": "2026-12-18"
+      "lastCheckedOn": "2026-12-25"
     },
     {
       "title": "Can We Break Fine-Grained and NP-Hardness Barriers if We’ve Seen the Graph Before? The Isomorphic-Priors Model",
@@ -717,7 +717,7 @@
       "score": 0,
       "matchedKeywords": [],
       "via": "accepted-list",
-      "lastCheckedOn": "2026-12-18"
+      "lastCheckedOn": "2026-12-25"
     },
     {
       "title": "Compressed Inverse Suffix Arrays",
@@ -789,7 +789,7 @@
       "score": 0,
       "matchedKeywords": [],
       "via": "accepted-list",
-      "lastCheckedOn": "2026-12-18"
+      "lastCheckedOn": "2026-12-25"
     },
     {
       "title": "Dense Subset Sum in Multi-Dimension",
@@ -865,7 +865,7 @@
       "score": 0,
       "matchedKeywords": [],
       "via": "accepted-list",
-      "lastCheckedOn": "2026-12-18"
+      "lastCheckedOn": "2026-12-25"
     },
     {
       "title": "Distances in Planar Graphs are Almost for Free!",
@@ -898,7 +898,7 @@
       "score": 0,
       "matchedKeywords": [],
       "via": "accepted-list",
-      "lastCheckedOn": "2026-12-18"
+      "lastCheckedOn": "2026-12-25"
     },
     {
       "title": "Doubly-Efficient Interactive Arguments for Bounded-Space from One-Way Functions",
@@ -908,7 +908,7 @@
       "score": 0,
       "matchedKeywords": [],
       "via": "accepted-list",
-      "lastCheckedOn": "2026-12-18"
+      "lastCheckedOn": "2026-12-25"
     },
     {
       "title": "DQC1-completeness of normalized trace estimation for functions of log-local Hamiltonians",
@@ -968,7 +968,7 @@
       "score": 0,
       "matchedKeywords": [],
       "via": "accepted-list",
-      "lastCheckedOn": "2026-12-18"
+      "lastCheckedOn": "2026-12-25"
     },
     {
       "title": "Dynamic Time Warping in the Low-Distance Regime",
@@ -1389,7 +1389,7 @@
         "optimization"
       ],
       "via": "accepted-list",
-      "lastCheckedOn": "2026-12-18"
+      "lastCheckedOn": "2026-12-25"
     },
     {
       "title": "Gap-Majority Lemmas in Communication Complexity",
@@ -2205,12 +2205,21 @@
         "Arindam Khan",
         "K. V. N. Sreenivas"
       ],
-      "score": 10,
+      "score": 15,
       "matchedKeywords": [
         "bin packing"
       ],
       "via": "accepted-list",
-      "lastCheckedOn": "2026-12-18"
+      "lastCheckedOn": "2026-12-25",
+      "arxivId": "2612.34286",
+      "arxivFoundOn": "2026-12-25",
+      "summary": "**技術と問題** オンラインビンパッキング (アイテムをビンに詰める問題) の確率的設定における統一的かつ漸近的最適アプローチの提案。\n\n**問題** 確率的な環境下でのビンパッキング問題において、最適なビンの数を保証するアルゴリズムの構築が求められている。特に、様々なモデルにおいて競争比を最適化することが課題である。\n\n**手法** 提案手法であるLearn-and-Executeフレームワークは、線形グルーピングを用いて入力の粗い構造表現を小さなサンプルから学習する。これにより、最適ビン数に対して$o(\text{OPT})$のビン数でアイテムを詰めることが可能となる。\n\n**結果** 提案アルゴリズムは、プロフェットビンパッキング問題や敵対的順序モデル、ランダム順序モデルにおいて、最適ビン数$\text{OPT}+o(\text{OPT})$でアイテムをパックできることを示した。特に、ランダム順序モデルでは競争比1を達成し、Kenyonによる1996年の未解決問題を解決した。",
+      "summaryStruct": {
+        "problem": "確率的な環境下でのビンパッキング問題において、最適なビンの数を保証するアルゴリズムの構築が求められている。特に、様々なモデルにおいて競争比を最適化することが課題である。",
+        "method": "提案手法であるLearn-and-Executeフレームワークは、線形グルーピングを用いて入力の粗い構造表現を小さなサンプルから学習する。これにより、最適ビン数に対して$o(\text{OPT})$のビン数でアイテムを詰めることが可能となる。",
+        "result": "提案アルゴリズムは、プロフェットビンパッキング問題や敵対的順序モデル、ランダム順序モデルにおいて、最適ビン数$\text{OPT}+o(\text{OPT})$でアイテムをパックできることを示した。特に、ランダム順序モデルでは競争比1を達成し、Kenyonによる1996年の未解決問題を解決した。",
+        "topic": "オンラインビンパッキング (アイテムをビンに詰める問題) の確率的設定における統一的かつ漸近的最適アプローチの提案。"
+      }
     },
     {
       "title": "Optimal PSPACE-hardness of Approximating $q$-CSP Reconfiguration",
@@ -2796,7 +2805,7 @@
         "optimization"
       ],
       "via": "accepted-list",
-      "lastCheckedOn": "2026-12-18"
+      "lastCheckedOn": "2026-12-25"
     },
     {
       "title": "Strong Low Degree Hardness for Stable Local Optima in Spin Glasses",
