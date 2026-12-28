@@ -1,0 +1,1688 @@
+{
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-28T01:52:10.499Z",
+  "items": [
+    {
+      "id": "6f50f4e0ebfcae73",
+      "kind": "paper",
+      "title": "Single Sample Prophet Inequalities for the Prize-Collecting Traveling Salesman",
+      "url": "https://arxiv.org/abs/2612.40366v1",
+      "summary": "**技術と問題** オンラインルーティング問題における要求の受け入れと拒否に関する最適化手法\n\n**問題** 本研究は、メトリック空間内で独立に分布から引き出される要求を処理するオンラインルーティング問題を扱っている。要求を受け入れるか拒否する際に、拒否には位置依存のペナルティが発生するという課題がある。\n\n**手法** 提案手法は、オフラインの最適解を持つ予言者と比較し、単一サンプルから得られる競争比を示す。任意の決定論的多項式時間の近似アルゴリズムを用いて、オンラインアルゴリズムに変換する方法を提案し、競争比を改善する。\n\n**結果** 単一サンプルからの競争比は約3.414であり、最良のオフライン境界を適用すると、競争比は約4.064となる。また、全てのオンラインアルゴリズムの競争因子の下限は約1.390であることを証明した。",
+      "summaryStruct": {
+        "problem": "本研究は、メトリック空間内で独立に分布から引き出される要求を処理するオンラインルーティング問題を扱っている。要求を受け入れるか拒否する際に、拒否には位置依存のペナルティが発生するという課題がある。",
+        "method": "提案手法は、オフラインの最適解を持つ予言者と比較し、単一サンプルから得られる競争比を示す。任意の決定論的多項式時間の近似アルゴリズムを用いて、オンラインアルゴリズムに変換する方法を提案し、競争比を改善する。",
+        "result": "単一サンプルからの競争比は約3.414であり、最良のオフライン境界を適用すると、競争比は約4.064となる。また、全てのオンラインアルゴリズムの競争因子の下限は約1.390であることを証明した。",
+        "topic": "オンラインルーティング問題における要求の受け入れと拒否に関する最適化手法"
+      },
+      "tags": [
+        "traveling salesman",
+        "tsp",
+        "polynomial-time"
+      ],
+      "score": 31,
+      "popularity": 0,
+      "keywordScore": 31,
+      "languageBonus": 0,
+      "matchedKeywords": [
+        "traveling salesman",
+        "tsp",
+        "polynomial-time"
+      ],
+      "source": "arxiv:cs.DS",
+      "publishedAt": "2026-12-24T05:41:52.000Z",
+      "fetchedAt": "2026-12-28T01:42:58.279Z",
+      "authors": [
+        "Calum MacRury",
+        "Tsugunobu Miyake",
+        "Alejandro Toriello"
+      ],
+      "thumbnail": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "id": "b07f246b49ce9797",
+      "kind": "paper",
+      "title": "Minimum Clique Bicoloring",
+      "url": "https://arxiv.org/abs/2612.40412v1",
+      "summary": "**技術と問題** 最小クリーク二色化問題 (グラフの色付け手法) の最適化とその困難性の分析\n\n**問題** 本論文は、最大クリークが少なくとも2色を含むように制約された最小クリーク二色化問題を扱っており、その計算困難性を明らかにすることを目的としています。特に、弱い調和グラフや立方体平面グラフなどにおけるNP完全性を示しています。\n\n**手法** 提案手法では、最小クリーク二色化問題が$Σ_2^{\text{P}}$-困難であることを証明し、特定のグラフクラスに対する多項式時間アルゴリズムを提供します。また、黒い頂点の数に基づくパラメータ化複雑性についても考察しています。\n\n**結果** 得られた結果として、完全グラフのクリーク幅に関して固定パラメータ可算性を示し、さらにいくつかの既知のグラフクラスに対して多項式時間で解けることを明らかにしました。最終的に、$O^*(2^{n})$の時間で動作する正確な指数アルゴリズムを提供し、計算可能性の境界を特定しました。",
+      "summaryStruct": {
+        "problem": "本論文は、最大クリークが少なくとも2色を含むように制約された最小クリーク二色化問題を扱っており、その計算困難性を明らかにすることを目的としています。特に、弱い調和グラフや立方体平面グラフなどにおけるNP完全性を示しています。",
+        "method": "提案手法では、最小クリーク二色化問題が$Σ_2^{\text{P}}$-困難であることを証明し、特定のグラフクラスに対する多項式時間アルゴリズムを提供します。また、黒い頂点の数に基づくパラメータ化複雑性についても考察しています。",
+        "result": "得られた結果として、完全グラフのクリーク幅に関して固定パラメータ可算性を示し、さらにいくつかの既知のグラフクラスに対して多項式時間で解けることを明らかにしました。最終的に、$O^*(2^{n})$の時間で動作する正確な指数アルゴリズムを提供し、計算可能性の境界を特定しました。",
+        "topic": "最小クリーク二色化問題 (グラフの色付け手法) の最適化とその困難性の分析"
+      },
+      "tags": [
+        "optimization",
+        "parameterized complexity",
+        "np-complete",
+        "fixed-parameter",
+        "polynomial-time"
+      ],
+      "score": 30,
+      "popularity": 0,
+      "keywordScore": 30,
+      "languageBonus": 0,
+      "matchedKeywords": [
+        "optimization",
+        "parameterized complexity",
+        "np-complete",
+        "fixed-parameter",
+        "polynomial-time"
+      ],
+      "source": "arxiv:cs.DS",
+      "publishedAt": "2026-12-24T06:28:51.000Z",
+      "fetchedAt": "2026-12-28T01:42:58.279Z",
+      "authors": [
+        "Shunsuke Hamada",
+        "Yuto Okada",
+        "Hirotaka Ono",
+        "+1"
+      ],
+      "thumbnail": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "id": "0dc4c873be630e48",
+      "kind": "news",
+      "title": "Kailh Star Magnetic Mini｜接点リーフの抵抗がない、ウルトラスムースなロープロファイル磁気スイッチ",
+      "url": "https://www.talpkeyboard.com/entry/kailh-star-magnetic-mini-ultra-smooth-linear-switch?utm_source=feed",
+      "summary": "Kailhの「Star Magnetic Mini」は、初期荷重30±10gf、総ストローク2.8±0.25mmのロープロファイル磁気キースイッチです。 一般的なメカニカルスイッチとは異なり、電気接点を使用せず、磁石と磁気センサーによってキーの押下位置を検出します。 この構造には、入力位置を自由に設定できるという機能上の利点に加えて、**金属接点を動かす際に生じる抵抗がない**という打鍵感の違いがあります。 [Kailh Star Magnetic Mini（30g/5個）｜",
+      "tags": [
+        "key-switch"
+      ],
+      "score": 30,
+      "popularity": 12,
+      "keywordScore": 3,
+      "languageBonus": 15,
+      "matchedKeywords": [
+        "key-switch"
+      ],
+      "source": "rss:talpkeyboard",
+      "publishedAt": "2026-12-27T13:38:54.000Z",
+      "fetchedAt": "2026-12-28T01:42:58.253Z",
+      "thumbnail": "https://cdn.image.st-hatena.com/image/scale/1b3e6a53289034f6f773b4e79fdfdb4c14cd5435/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2FT%2FTALPKEYBOARD%2F20261227%2F20261227223616.jpg"
+    },
+    {
+      "id": "73b3b05399e72be2",
+      "kind": "news",
+      "title": "Anthropic Employee: Claude 'Should Be Allowed to Kill in Some Circumstances'",
+      "url": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
+      "summary": "",
+      "tags": [
+        "claude",
+        "anthropic"
+      ],
+      "score": 27,
+      "popularity": 15,
+      "keywordScore": 12,
+      "languageBonus": 0,
+      "matchedKeywords": [
+        "claude",
+        "anthropic"
+      ],
+      "source": "hn:claude",
+      "publishedAt": "2026-12-28T01:04:18.000Z",
+      "fetchedAt": "2026-12-28T01:42:58.253Z",
+      "thumbnail": "https://kotaku.com/app/uploads/2026/07/terminator-2d-no-fate-1200x675.jpg"
+    },
+    {
+      "id": "594b78570a58d7f8",
+      "kind": "news",
+      "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+      "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
+      "summary": "",
+      "tags": [
+        "claude",
+        "anthropic"
+      ],
+      "score": 27,
+      "popularity": 15,
+      "keywordScore": 12,
+      "languageBonus": 0,
+      "matchedKeywords": [
+        "claude",
+        "anthropic"
+      ],
+      "source": "hn:claude",
+      "publishedAt": "2026-12-27T23:05:55.000Z",
+      "fetchedAt": "2026-12-28T01:42:58.253Z"
+    },
+    {
+      "id": "9400437fb830a10a",
+      "kind": "news",
+      "title": "Greenkeysの2026年を振り返って｜キーボードと私の一年",
+      "url": "https://green-keys.info/greenkeys-2026-year-in-review/",
+      "summary": "今年最後のコラムです。 あっという間に年の瀬を迎え、今年も残すところあとわずかになりました。 今年も一年、Greenkeysをご覧いただきありがとうございました。 こういった年末の振り返りコンテンツを書くにあたって、今年 […]",
+      "tags": [
+        "キーボード"
+      ],
+      "score": 26,
+      "popularity": 5,
+      "keywordScore": 6,
+      "languageBonus": 15,
+      "matchedKeywords": [
+        "キーボード"
+      ],
+      "source": "rss:greenkeys",
+      "publishedAt": "2026-12-28T01:19:49.000Z",
+      "fetchedAt": "2026-12-28T01:42:58.253Z",
+      "thumbnail": "https://green-keys.info/wp-content/uploads/2026/12/9063d59142e335d8204391392aed1eac.png"
+    },
+    {
+      "id": "34680262bedd49e6",
+      "kind": "news",
+      "title": "Claude CodeでWordやExcel、PDFを読ませる手順と確認点",
+      "url": "https://zenn.dev/starken/articles/claude-code-read-office-pdf-markitdown",
+      "summary": "",
+      "tags": [
+        "claude"
+      ],
+      "score": 23,
+      "popularity": 8,
+      "keywordScore": 0,
+      "languageBonus": 15,
+      "matchedKeywords": [],
+      "popularityLabel": "Zenn ♥ 8",
+      "source": "zenn-api:claude",
+      "publishedAt": "2026-12-25T19:10:53.490+09:00",
+      "fetchedAt": "2026-12-28T01:42:58.253Z",
+      "thumbnail": "https://res.cloudinary.com/zenn/image/upload/s--WVuwjbAy--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Claude%2520Code%25E3%2581%25A7Word%25E3%2582%2584Excel%25E3%2580%2581PDF%25E3%2582%2592%25E8%25AA%25AD%25E3%2581%25BE%25E3%2581%259B%25E3%2582%258B%25E6%2589%258B%25E9%25A0%2586%25E3%2581%25A8%25E7%25A2%25BA%25E8%25AA%258D%25E7%2582%25B9%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:starken%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jTE9yUWc2UTRBV0Z2elJWcnUwTG55cmdITW85TmZzQzZidkhOVmpoWkNpRXUzeWF3PXMyNTAtYw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+    },
+    {
+      "id": "0e2fb1cb3f56a5b6",
+      "kind": "news",
+      "title": "【Claude Code】2026 年、AI で開発効率を上げるためにやった 7 つのこと",
+      "url": "https://zenn.dev/linkedge/articles/24a4a36aebe5dc",
+      "summary": "",
+      "tags": [
+        "claude"
+      ],
+      "score": 22,
+      "popularity": 7,
+      "keywordScore": 0,
+      "languageBonus": 15,
+      "matchedKeywords": [],
+      "popularityLabel": "Zenn ♥ 5",
+      "source": "zenn-api:claude",
+      "publishedAt": "2026-12-27T19:36:57.315+09:00",
+      "fetchedAt": "2026-12-28T01:42:58.253Z",
+      "thumbnail": "https://res.cloudinary.com/zenn/image/upload/s--mHKyPypo--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2580%2590Claude%2520Code%25E3%2580%25912026%2520%25E5%25B9%25B4%25E3%2580%2581AI%2520%25E3%2581%25A7%25E9%2596%258B%25E7%2599%25BA%25E5%258A%25B9%25E7%258E%2587%25E3%2582%2592%25E4%25B8%258A%25E3%2581%2592%25E3%2582%258B%25E3%2581%259F%25E3%2582%2581%25E3%2581%25AB%25E3%2582%2584%25E3%2581%25A3%25E3%2581%259F%25207%2520%25E3%2581%25A4%25E3%2581%25AE%25E3%2581%2593%25E3%2581%25A8%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:RyoyaOkuma%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzNmZmE4YTI1NWMuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:%25E6%25A0%25AA%25E5%25BC%258F%25E4%25BC%259A%25E7%25A4%25BEL%2526E%2520Group%2Cx_220%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSzhIN0k1TWtwTzN0SFJZOWQzRzVSdTVyVlpRVmI1MG5IWG1HWTdwdk5ublk4PXM5Ni1j%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+    },
+    {
+      "id": "2004935c3fac39a8",
+      "kind": "news",
+      "title": "Anthropic engineer argues Claude should have conditional lethal authority",
+      "url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
+      "summary": "",
+      "tags": [
+        "claude",
+        "anthropic"
+      ],
+      "score": 22,
+      "popularity": 10,
+      "keywordScore": 12,
+      "languageBonus": 0,
+      "matchedKeywords": [
+        "claude",
+        "anthropic"
+      ],
+      "source": "hn:claude",
+      "publishedAt": "2026-12-28T00:07:54.000Z",
+      "fetchedAt": "2026-12-28T01:42:58.253Z",
+      "thumbnail": "https://files.zhedge.com/cdn-cgi/image/width=1200,quality=85,format=auto/https://cms.zerohedge.com/sites/default/files/2026-12/THREAT%20LEVEL%20DETECTED.jpeg"
+    },
+    {
+      "id": "257ab41660f17db6",
+      "kind": "news",
+      "title": "AvaloniaとRustでWindows用爆速画像ビューアーを作った",
+      "url": "https://qiita.com/radian-jp/items/36f32b6bfac9ea88745b",
+      "summary": "Windows 用の画像・動画ビューアー「IMV」を作って公開しています。フォルダツリーとサムネイル一覧から選び、見開きで読めるビューアーです。 まずは、サムネイル表示の速さをエクスプローラーと比べた動画をご覧ください。 ![速度比較](https://static.zenn.studio/user-upload/b152fb744c84-20261227.webp) 約11MBのJPEG画像70枚を初めて開いたとき、サムネイルがそろうまでの時間は次のとおりでした。 | | ",
+      "tags": [
+        "rust"
+      ],
+      "score": 21,
+      "popularity": 6,
+      "keywordScore": 0,
+      "languageBonus": 15,
+      "matchedKeywords": [],
+      "popularityLabel": "Qiita LGTM 4",
+      "source": "qiita-api:rust",
+      "publishedAt": "2026-12-27T22:41:52+09:00",
+      "fetchedAt": "2026-12-28T01:42:58.253Z",
+      "thumbnail": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Fadvent-calendar-ogp-background-7940cd1c8db80a7ec40711d90f43539e.jpg%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRmF2YXRhcnMxLmdpdGh1YnVzZXJjb250ZW50LmNvbSUyRnUlMkYxMjQ1MzQzMiUzRnYlM0Q0P2l4bGliPXJiLTQuMS4xJmFyPTElM0ExJmZpdD1jcm9wJm1hc2s9ZWxsaXBzZSZiZz1GRkZGRkYmZm09cG5nMzImcz0zMjc5YTQxZGFhMTU1Mjg1N2Y3YTA2MzQxYTQ4NGRhOA%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D7d773a10d3f80a2a1b880985c295bc57?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9QXZhbG9uaWElRTMlODElQThSdXN0JUUzJTgxJUE3V2luZG93cyVFNyU5NCVBOCVFNyU4OCU4NiVFOSU4MCU5RiVFNyU5NCVCQiVFNSU4MyU4RiVFMyU4MyU5MyVFMyU4MyVBNSVFMyU4MyVCQyVFMyU4MiVBMiVFMyU4MyVCQyVFMyU4MiU5MiVFNCVCRCU5QyVFMyU4MSVBMyVFMyU4MSU5RiZ0eHQtYWxpZ249bGVmdCUyQ3RvcCZ0eHQtY29sb3I9JTIzM0EzQzNDJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTU2JnR4dC1wYWQ9MCZzPTQ5OWYwMzFlM2U4NGZjZGVmOGE3ZTE1MDk0ZGUwZDQ2&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDByYWRpYW4tanAmdHh0LWNvbG9yPSUyMzNBM0MzQyZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz02OTQyZmEyMmM0OWYzOGU5NTM3MDY0NWQ0ZTM1YmEzOQ&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=72c89a2d4fbbfda7d8964c42d5d85d3c"
+    },
+    {
+      "id": "fe36ca785f5ba5a0",
+      "kind": "news",
+      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+      "url": "http://chunkofcoal.com/posts/gpu-json/",
+      "summary": "",
+      "tags": [
+        "algorithm"
+      ],
+      "score": 21,
+      "popularity": 15,
+      "keywordScore": 6,
+      "languageBonus": 0,
+      "matchedKeywords": [
+        "algorithm"
+      ],
+      "source": "hn:algorithm",
+      "publishedAt": "2026-12-27T16:51:00.000Z",
+      "fetchedAt": "2026-12-28T01:42:58.253Z"
+    },
+    {
+      "id": "36a5be594b72bdb6",
+      "kind": "news",
+      "title": "AI駆動でFreeBSD用ツールを作ってみた話",
+      "url": "https://qiita.com/yshdsnd/items/2af1af6b0430dceff300",
+      "summary": "# 1\\. はじめに ― せっかく Antigravity CLI が動くならコードを書かせたい 先日、FreeBSD の Linuxulator 上で Google の Antigravity CLI（`agy`）を動かした話を書きました。 https://qiita.com/yshdsnd/items/4f6d101094601a86dee6 せっかく手元の FreeBSD マシンで AI エージェントが思い通りに動くようになったので、今度は「**ガンガンコードを書かせて",
+      "tags": [
+        "rust"
+      ],
+      "score": 21,
+      "popularity": 6,
+      "keywordScore": 0,
+      "languageBonus": 15,
+      "matchedKeywords": [],
+      "popularityLabel": "Qiita LGTM 4",
+      "source": "qiita-api:rust",
+      "publishedAt": "2026-12-27T00:32:50+09:00",
+      "fetchedAt": "2026-12-28T01:42:58.253Z",
+      "thumbnail": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Fadvent-calendar-ogp-background-7940cd1c8db80a7ec40711d90f43539e.jpg%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnBicy50d2ltZy5jb20lMkZwcm9maWxlX2ltYWdlcyUyRjc4MDA1MDM1OSUyRnBoYW50b21fc2hhcmt0ZWV0aF9iaWdnZXIuanBnP2l4bGliPXJiLTQuMS4xJmFyPTElM0ExJmZpdD1jcm9wJm1hc2s9ZWxsaXBzZSZiZz1GRkZGRkYmZm09cG5nMzImcz1iOTA3M2YzODZkN2I3Y2IxYTFlNjZkZjlhNDQzNzIwNw%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3Dc32e499752482c674feba6d590b4b2c5?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9QUklRTklQTclODYlRTUlOEIlOTUlRTMlODElQTdGcmVlQlNEJUU3JTk0JUE4JUUzJTgzJTg0JUUzJTgzJUJDJUUzJTgzJUFCJUUzJTgyJTkyJUU0JUJEJTlDJUUzJTgxJUEzJUUzJTgxJUE2JUUzJTgxJUJGJUUzJTgxJTlGJUU4JUE5JUIxJnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMzQTNDM0MmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9ZWY0NzdkNjJjZWJiNWJkNDJjMmQ0NTI5M2UxYWNhMzA&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDB5c2hkc25kJnR4dC1jb2xvcj0lMjMzQTNDM0MmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9MzYmdHh0LXBhZD0wJnM9M2E0YzBmMWM5MmEwNDJmM2ViMDJmMGUzMWZhMzU2ZDA&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=5f05464f40b74aad8794da9b9ae9bce7"
+    },
+    {
+      "id": "90b84594ca482b28",
+      "kind": "news",
+      "title": "RustとSlintでプレゼンアプリを作ったら、Slint本体に5つのPRを送ることになった",
+      "url": "https://qiita.com/koichiro/items/ff3ef50e619750981df7",
+      "summary": "メリークリスマス！ Slint Advent Calendar 2026、最終日の記事です。 昨日、12月24日は、@hermit4さんの「[PySide6(QML) vs Slint-Python を 2026 年版で比べ直す](https://qiita.com/hermit4/items/54fb1633051ce8ff7fb7)」でした。アナログ時計を題材に、針の回転やメモリ使用量など、2年前の比較で気になった点を改めて検証されています。 今日は、私がRustとSli",
+      "tags": [
+        "rust"
+      ],
+      "score": 21,
+      "popularity": 6,
+      "keywordScore": 0,
+      "languageBonus": 15,
+      "matchedKeywords": [],
+      "popularityLabel": "Qiita LGTM 4",
+      "source": "qiita-api:rust",
+      "publishedAt": "2026-12-25T00:01:48+09:00",
+      "fetchedAt": "2026-12-28T01:42:58.253Z",
+      "thumbnail": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Fadvent-calendar-ogp-background-7940cd1c8db80a7ec40711d90f43539e.jpg%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnFpaXRhLWltYWdlLXN0b3JlLnMzLmFtYXpvbmF3cy5jb20lMkYwJTJGNzUxMDQlMkZwcm9maWxlLWltYWdlcyUyRjE0Nzk3OTI2MTU_aXhsaWI9cmItNC4xLjEmYXI9MSUzQTEmZml0PWNyb3AmbWFzaz1lbGxpcHNlJmJnPUZGRkZGRiZmbT1wbmczMiZzPWY0OTU2NzUzYmNiZWQwYzBkYWM0NmMwNTc1Yzc1OWVl%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D3626155451e25882e617789eed14053f?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9UnVzdCVFMyU4MSVBOFNsaW50JUUzJTgxJUE3JUUzJTgzJTk3JUUzJTgzJUFDJUUzJTgyJUJDJUUzJTgzJUIzJUUzJTgyJUEyJUUzJTgzJTk3JUUzJTgzJUFBJUUzJTgyJTkyJUU0JUJEJTlDJUUzJTgxJUEzJUUzJTgxJTlGJUUzJTgyJTg5JUUzJTgwJTgxU2xpbnQlRTYlOUMlQUMlRTQlQkQlOTMlRTMlODElQUI1JUUzJTgxJUE0JUUzJTgxJUFFUFIlRTMlODIlOTIlRTklODAlODElRTMlODIlOEIlRTMlODElOTMlRTMlODElQTglRTMlODElQUIlRTMlODElQUElRTMlODElQTMlRTMlODElOUYmdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzNBM0MzQyZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz0wY2YwZmI1NjkwNTU0OThlZGMwZmQzYTYyMDY1ZDdlNg&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBrb2ljaGlybyZ0eHQtY29sb3I9JTIzM0EzQzNDJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPTMzMGQ5ZmY1YTM1NTNmM2U5MDY1OWMzMDkzNjhiOGFi&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=b5b207413552cf87a42f143d3ce05718"
+    },
+    {
+      "id": "a1e2cdf9d20bf703",
+      "kind": "news",
+      "title": "Clone可能なコルーチンを実現するRustマクロを作った",
+      "url": "https://zenn.dev/todesking/articles/ada0f26fb928fb",
+      "summary": "",
+      "tags": [
+        "rust"
+      ],
+      "score": 21,
+      "popularity": 6,
+      "keywordScore": 0,
+      "languageBonus": 15,
+      "matchedKeywords": [],
+      "popularityLabel": "Zenn ♥ 4",
+      "source": "zenn-api:rust",
+      "publishedAt": "2026-12-25T23:26:30.584+09:00",
+      "fetchedAt": "2026-12-28T01:42:58.253Z",
+      "thumbnail": "https://res.cloudinary.com/zenn/image/upload/s--038n_Irb--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Clone%25E5%258F%25AF%25E8%2583%25BD%25E3%2581%25AA%25E3%2582%25B3%25E3%2583%25AB%25E3%2583%25BC%25E3%2583%2581%25E3%2583%25B3%25E3%2582%2592%25E5%25AE%259F%25E7%258F%25BE%25E3%2581%2599%25E3%2582%258BRust%25E3%2583%259E%25E3%2582%25AF%25E3%2583%25AD%25E3%2582%2592%25E4%25BD%259C%25E3%2581%25A3%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:todesking%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzJiNGY3OGYyOTUuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+    },
+    {
+      "id": "eae42434613c12a4",
+      "kind": "news",
+      "title": "人間の1局を手本に強くなるゲームAI ―― 生成AIと作った9か月のふりかえり",
+      "url": "https://zenn.dev/kacky/articles/be23ed2132f8f5",
+      "summary": "",
+      "tags": [
+        "rust"
+      ],
+      "score": 21,
+      "popularity": 6,
+      "keywordScore": 0,
+      "languageBonus": 15,
+      "matchedKeywords": [],
+      "popularityLabel": "Zenn ♥ 4",
+      "source": "zenn-api:rust",
+      "publishedAt": "2026-12-25T07:00:05.740+09:00",
+      "fetchedAt": "2026-12-28T01:42:58.253Z",
+      "thumbnail": "https://res.cloudinary.com/zenn/image/upload/s--L7ZHt2wK--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E4%25BA%25BA%25E9%2596%2593%25E3%2581%25AE1%25E5%25B1%2580%25E3%2582%2592%25E6%2589%258B%25E6%259C%25AC%25E3%2581%25AB%25E5%25BC%25B7%25E3%2581%258F%25E3%2581%25AA%25E3%2582%258B%25E3%2582%25B2%25E3%2583%25BC%25E3%2583%25A0AI%2520%25E2%2580%2595%25E2%2580%2595%2520%25E7%2594%259F%25E6%2588%2590AI%25E3%2581%25A8%25E4%25BD%259C%25E3%2581%25A3%25E3%2581%259F9%25E3%2581%258B%25E6%259C%2588%25E3%2581%25AE%25E3%2581%25B5%25E3%2582%258A%25E3%2581%258B%25E3%2581%2588%25E3%2582%258A%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:kacky%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzllNDNjY2VhMWEuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+    },
+    {
+      "id": "ca1d4d6821dbe9fb",
+      "kind": "news",
+      "title": "Rattleで機械学習ライブラリを作ったら、どんな設計になるだろう？",
+      "url": "https://zenn.dev/sunyeul89/articles/rattle-ml-library",
+      "summary": "",
+      "tags": [
+        "python"
+      ],
+      "score": 21,
+      "popularity": 6,
+      "keywordScore": 0,
+      "languageBonus": 15,
+      "matchedKeywords": [],
+      "popularityLabel": "Zenn ♥ 4",
+      "source": "zenn-api:python",
+      "publishedAt": "2026-12-25T16:02:06.791+09:00",
+      "fetchedAt": "2026-12-28T01:42:58.253Z",
+      "thumbnail": "https://res.cloudinary.com/zenn/image/upload/s--_nHkUB4v--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Rattle%25E3%2581%25A7%25E6%25A9%259F%25E6%25A2%25B0%25E5%25AD%25A6%25E7%25BF%2592%25E3%2583%25A9%25E3%2582%25A4%25E3%2583%2596%25E3%2583%25A9%25E3%2583%25AA%25E3%2582%2592%25E4%25BD%259C%25E3%2581%25A3%25E3%2581%259F%25E3%2582%2589%25E3%2580%2581%25E3%2581%25A9%25E3%2582%2593%25E3%2581%25AA%25E8%25A8%25AD%25E8%25A8%2588%25E3%2581%25AB%25E3%2581%25AA%25E3%2582%258B%25E3%2581%25A0%25E3%2582%258D%25E3%2581%2586%25EF%25BC%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2582%25B8%25E3%2583%25A5%25E3%2583%25B3%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jS0FYNTFHSTU1RUMxekhtVm5tRXhZY281ZlBNSXRxUEVsR3Q5d0pOdGNMMU9UOGhCUU14QT1zOTYtYw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+    },
+    {
+      "id": "c726fef34b014741",
+      "kind": "news",
+      "title": "Claude Tagやdotsがある中、それでも社内エージェントを作る理由と5つの判断軸",
+      "url": "https://zenn.dev/coten/articles/c7f374c5e699eb",
+      "summary": "",
+      "tags": [
+        "claude"
+      ],
+      "score": 21,
+      "popularity": 6,
+      "keywordScore": 0,
+      "languageBonus": 15,
+      "matchedKeywords": [],
+      "popularityLabel": "Zenn ♥ 4",
+      "source": "zenn-api:claude",
+      "publishedAt": "2026-12-25T17:10:50.712+09:00",
+      "fetchedAt": "2026-12-28T01:42:58.253Z",
+      "thumbnail": "https://res.cloudinary.com/zenn/image/upload/s--jEGqyHAS--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Claude%2520Tag%25E3%2582%2584dots%25E3%2581%258C%25E3%2581%2582%25E3%2582%258B%25E4%25B8%25AD%25E3%2580%2581%25E3%2581%259D%25E3%2582%258C%25E3%2581%25A7%25E3%2582%2582%25E7%25A4%25BE%25E5%2586%2585%25E3%2582%25A8%25E3%2583%25BC%25E3%2582%25B8%25E3%2582%25A7%25E3%2583%25B3%25E3%2583%2588%25E3%2582%2592%25E4%25BD%259C%25E3%2582%258B%25E7%2590%2586%25E7%2594%25B1%25E3%2581%25A85%25E3%2581%25A4%25E3%2581%25AE%25E5%2588%25A4%25E6%2596%25AD%25E8%25BB%25B8%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:takuuum%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzhhNTA3MmI3YjAuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:%25E6%25A0%25AA%25E5%25BC%258F%25E4%25BC%259A%25E7%25A4%25BECOTEN%2Cx_220%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUxtNXd1MFlRTkVXanpfTE9ZSHVjUDFMM29qM0hvbDJUVFlBcGFUcXBGZjdEREk9czk2LWM=%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+    },
+    {
+      "id": "ed76c0b96ecda009",
+      "kind": "news",
+      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+      "summary": "",
+      "tags": [
+        "anthropic"
+      ],
+      "score": 21,
+      "popularity": 15,
+      "keywordScore": 6,
+      "languageBonus": 0,
+      "matchedKeywords": [
+        "anthropic"
+      ],
+      "source": "hn:anthropic",
+      "publishedAt": "2026-12-25T19:58:31.000Z",
+      "fetchedAt": "2026-12-28T01:42:58.253Z"
+    },
+    {
+      "id": "4f51a83d38add7bd",
+      "kind": "news",
+      "title": "Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]",
+      "url": "https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf",
+      "summary": "",
+      "tags": [
+        "anthropic"
+      ],
+      "score": 21,
+      "popularity": 15,
+      "keywordScore": 6,
+      "languageBonus": 0,
+      "matchedKeywords": [
+        "anthropic"
+      ],
+      "source": "hn:anthropic",
+      "publishedAt": "2026-12-24T22:16:21.000Z",
+      "fetchedAt": "2026-12-28T01:42:58.253Z"
+    },
+    {
+      "id": "66c2fb1eee1afd97",
+      "kind": "paper",
+      "title": "A Case for Forecast-Free Energy Management in Campus and AI Data Center Microgrids Using Online Convex Learning",
+      "url": "https://arxiv.org/abs/2612.40346v1",
+      "summary": "**技術と問題** オンライン凸学習 (OCL) を用いた大学キャンパスのマイクログリッドとデータセンターの発電とバッテリーのスケジューリング\n\n**問題** 不確実な運用条件下でのローカル発電機とバッテリーのスケジューリングは、予測と最適化問題の解決が必要であり、コストが高くなる可能性があります。\n\n**手法** OCLは予測を必要とせず、頻繁な更新をサポートする軽量なフィードバックベースのアプローチであり、これによりコストを削減し、効率を向上させることができます。\n\n**結果** 実験の結果、OCLは基準となるMIQPと同等またはそれ以上の性能を示し、特にキャンパス需要とAI推論需要において優れた結果を得ました。",
+      "summaryStruct": {
+        "problem": "不確実な運用条件下でのローカル発電機とバッテリーのスケジューリングは、予測と最適化問題の解決が必要であり、コストが高くなる可能性があります。",
+        "method": "OCLは予測を必要とせず、頻繁な更新をサポートする軽量なフィードバックベースのアプローチであり、これによりコストを削減し、効率を向上させることができます。",
+        "result": "実験の結果、OCLは基準となるMIQPと同等またはそれ以上の性能を示し、特にキャンパス需要とAI推論需要において優れた結果を得ました。",
+        "topic": "オンライン凸学習 (OCL) を用いた大学キャンパスのマイクログリッドとデータセンターの発電とバッテリーのスケジューリング"
+      },
+      "tags": [
+        "optimize",
+        "optimization",
+        "scheduling",
+        "mixed-integer"
+      ],
+      "score": 17,
+      "popularity": 0,
+      "keywordScore": 17,
+      "languageBonus": 0,
+      "matchedKeywords": [
+        "optimize",
+        "optimization",
+        "scheduling",
+        "mixed-integer"
+      ],
+      "source": "arxiv:math.OC",
+      "publishedAt": "2026-12-24T05:24:41.000Z",
+      "fetchedAt": "2026-12-28T01:42:58.279Z",
+      "authors": [
+        "Fuat Can Beylunioglu",
+        "Mostafa Farrokhabadi",
+        "Samira Ebrahimi Kahou"
+      ],
+      "thumbnail": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "id": "e885d25b29b6129a",
+      "kind": "paper",
+      "title": "Complexity of Clearance-Constrained Geometric Matching",
+      "url": "https://arxiv.org/abs/2612.40661v1",
+      "summary": "**技術と問題** 幾何グラフにおけるクリアランス制約付きマッチングの複雑性の研究\n\n**問題** クリアランス制約付きマッチングとは、マッチングの各辺が指定された距離以上離れている必要がある問題であり、これは航空交通管理やロボティクスなどの応用から生じる課題です。\n\n**手法** 本研究では、さまざまなグラフに対してクリアランス制約付き完璧マッチングの存在を決定する問題がNP完全であることを証明し、マッチングのサイズkによってパラメータ化された問題に対してW[1]-完全およびNP完全であることを示します。また、平面における最大基数バージョンに対して準多項式時間近似スキームを提供します。\n\n**結果** すべての辺の長さがクリアランスの定数倍以下である場合、次元d（d≥2）の空間において多項式時間近似スキームを得ることができます。",
+      "summaryStruct": {
+        "problem": "クリアランス制約付きマッチングとは、マッチングの各辺が指定された距離以上離れている必要がある問題であり、これは航空交通管理やロボティクスなどの応用から生じる課題です。",
+        "method": "本研究では、さまざまなグラフに対してクリアランス制約付き完璧マッチングの存在を決定する問題がNP完全であることを証明し、マッチングのサイズkによってパラメータ化された問題に対してW[1]-完全およびNP完全であることを示します。また、平面における最大基数バージョンに対して準多項式時間近似スキームを提供します。",
+        "result": "すべての辺の長さがクリアランスの定数倍以下である場合、次元d（d≥2）の空間において多項式時間近似スキームを得ることができます。",
+        "topic": "幾何グラフにおけるクリアランス制約付きマッチングの複雑性の研究"
+      },
+      "tags": [
+        "np-complete",
+        "polynomial-time"
+      ],
+      "score": 16,
+      "popularity": 0,
+      "keywordScore": 16,
+      "languageBonus": 0,
+      "matchedKeywords": [
+        "np-complete",
+        "polynomial-time"
+      ],
+      "source": "arxiv:cs.CC",
+      "publishedAt": "2026-12-24T09:28:51.000Z",
+      "fetchedAt": "2026-12-28T01:42:58.279Z",
+      "authors": [
+        "Damir Hasić",
+        "Adis Alihodžić",
+        "Damir Hasanspahić"
+      ],
+      "thumbnail": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "id": "6cfea7d9168c2698",
+      "kind": "news",
+      "title": "ping はもう setuid されていないし、raw socket も使ってない",
+      "url": "https://zenn.dev/kariya_mitsuru/articles/7c3e9a51d0b264",
+      "summary": "",
+      "tags": [
+        "話題"
+      ],
+      "score": 14,
+      "popularity": 23,
+      "keywordScore": 0,
+      "languageBonus": 0,
+      "matchedKeywords": [],
+      "popularityLabel": "Zenn ♥ 59",
+      "source": "zenn-trending",
+      "publishedAt": "2026-12-27T16:43:48.608+09:00",
+      "fetchedAt": "2026-12-28T01:52:09.239Z",
+      "thumbnail": "https://res.cloudinary.com/zenn/image/upload/s--TvGYJdCU--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:ping%2520%25E3%2581%25AF%25E3%2582%2582%25E3%2581%2586%2520setuid%2520%25E3%2581%2595%25E3%2582%258C%25E3%2581%25A6%25E3%2581%2584%25E3%2581%25AA%25E3%2581%2584%25E3%2581%2597%25E3%2580%2581raw%2520socket%2520%25E3%2582%2582%25E4%25BD%25BF%25E3%2581%25A3%25E3%2581%25A6%25E3%2581%25AA%25E3%2581%2584%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2581%258B%25E3%2582%258A%25E3%2582%2584%25E3%2581%25BF%25E3%2581%25A4%25E3%2582%258B%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly96ZW5uLWRldi5naXRodWIuaW8vZGVmYXVsdC1hdmF0YXJzL2Rhcmsvay5wbmc=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+    },
+    {
+      "id": "df8609354b3315e7",
+      "kind": "news",
+      "title": "Pulling up the ladder, locking down the future",
+      "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+      "summary": "",
+      "tags": [
+        "話題"
+      ],
+      "score": 11,
+      "popularity": 15,
+      "keywordScore": 0,
+      "languageBonus": 0,
+      "matchedKeywords": [],
+      "source": "hn-trending",
+      "publishedAt": "2026-12-27T15:02:38.000Z",
+      "fetchedAt": "2026-12-28T01:52:09.239Z",
+      "thumbnail": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/hero_hu_d742049834cbf8a0.jpg"
+    },
+    {
+      "id": "217c79243a8b9b00",
+      "kind": "news",
+      "title": "みんな何かを作っているけど、誰も何も使っていない【個人開発】",
+      "url": "https://qiita.com/yangon/items/5dee7bc92749e8f714a1",
+      "summary": "",
+      "tags": [
+        "話題",
+        "個人開発",
+        "ai",
+        "生成ai",
+        "aiエージェント",
+        "claudecode"
+      ],
+      "score": 10,
+      "popularity": 19,
+      "keywordScore": 0,
+      "languageBonus": 0,
+      "matchedKeywords": [],
+      "popularityLabel": "Qiita LGTM 41",
+      "source": "qiita-trending",
+      "publishedAt": "2026-12-27T10:25:29+09:00",
+      "fetchedAt": "2026-12-28T01:52:09.239Z",
+      "thumbnail": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Fadvent-calendar-ogp-background-7940cd1c8db80a7ec40711d90f43539e.jpg%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkY0Mjk0NzUyJTJGN2QwNDAyNGE2YWUzZjFkYzJiYzJjNjZhZGZlMjAzMjU0Y2JjMzIyZiUyRnhfbGFyZ2UucG5nJTNGMTc2NTMzNzUyMD9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9ODRkMjMyYWI1OWIwNWI2OGNhZDBjMmZhYWVhMjRkNGM%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D631477ec2ba9ac3ca6da01e96a925f27?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUUzJTgxJUJGJUUzJTgyJTkzJUUzJTgxJUFBJUU0JUJEJTk1JUUzJTgxJThCJUUzJTgyJTkyJUU0JUJEJTlDJUUzJTgxJUEzJUUzJTgxJUE2JUUzJTgxJTg0JUUzJTgyJThCJUUzJTgxJTkxJUUzJTgxJUE5JUUzJTgwJTgxJUU4JUFBJUIwJUUzJTgyJTgyJUU0JUJEJTk1JUUzJTgyJTgyJUU0JUJEJUJGJUUzJTgxJUEzJUUzJTgxJUE2JUUzJTgxJTg0JUUzJTgxJUFBJUUzJTgxJTg0JUUzJTgwJTkwJUU1JTgwJThCJUU0JUJBJUJBJUU5JTk2JThCJUU3JTk5JUJBJUUzJTgwJTkxJnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMzQTNDM0MmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9ZjI2OTg1NzQ3ODk3YzgwYjZjOWE4YTFmNDMxYjU1OTI&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDB5YW5nb24mdHh0LWNvbG9yPSUyMzNBM0MzQyZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz03YzllZGMzNGQ4MmQ4ZDZiZGUyOGEzMmI1ZmMzMWE1MA&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=7a691de5ad7b9ff4e0cc822846b3eb6b"
+    },
+    {
+      "id": "518871586550aa24",
+      "kind": "paper",
+      "title": "From One-Bit Selection to Total Search with Few Solutions",
+      "url": "https://arxiv.org/abs/2612.40947v1",
+      "summary": "**技術と問題** TFNP (全ての解が存在する計算問題) における1ビット選択仮説を用いた解の探索手法の提案\n\n**問題** TFNP問題に対して、全ての解のうちの一つのビットを多項式時間で計算できると仮定した場合、全解を見つけるための効率的な手法を探求しています。特に、入力の長さがnのとき、解の数がO(log n)である場合に焦点を当てています。\n\n**手法** 提案手法は、1ビット選択仮説を用いることで、全解を効率的に見つけることが可能であることを示しています。このアプローチは、特定の条件下で多項式時間のアルゴリズムを提供し、量子アルゴリズムに対しても適用可能です。\n\n**結果** 解の数が多項式的に成長し、s(n)/log nが無限大である場合、提案手法は無限に多くの長さに対して成功確率が最大で2^{-Ω(s(n))}となる問題を構築しました。",
+      "summaryStruct": {
+        "problem": "TFNP問題に対して、全ての解のうちの一つのビットを多項式時間で計算できると仮定した場合、全解を見つけるための効率的な手法を探求しています。特に、入力の長さがnのとき、解の数がO(log n)である場合に焦点を当てています。",
+        "method": "提案手法は、1ビット選択仮説を用いることで、全解を効率的に見つけることが可能であることを示しています。このアプローチは、特定の条件下で多項式時間のアルゴリズムを提供し、量子アルゴリズムに対しても適用可能です。",
+        "result": "解の数が多項式的に成長し、s(n)/log nが無限大である場合、提案手法は無限に多くの長さに対して成功確率が最大で2^{-Ω(s(n))}となる問題を構築しました。",
+        "topic": "TFNP (全ての解が存在する計算問題) における1ビット選択仮説を用いた解の探索手法の提案"
+      },
+      "tags": [
+        "polynomial-time",
+        "quantum-computing"
+      ],
+      "score": 6,
+      "popularity": 0,
+      "keywordScore": 6,
+      "languageBonus": 0,
+      "matchedKeywords": [
+        "polynomial-time",
+        "quantum-computing"
+      ],
+      "source": "arxiv:cs.CC",
+      "publishedAt": "2026-12-24T13:04:46.000Z",
+      "fetchedAt": "2026-12-28T01:42:58.279Z",
+      "authors": [
+        "Valery",
+        "Grishin",
+        "Aryeh Lev Zabokritskiy"
+      ],
+      "thumbnail": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "id": "bbd2d6e2fdc0930f",
+      "kind": "paper",
+      "title": "Genetic programming with multi-source transfer learning for scheduling applications in Edge and Fog computing",
+      "url": "https://doi.org/10.1016/j.swevo.2026.102665",
+      "summary": "",
+      "tags": [
+        "scheduling"
+      ],
+      "score": 4,
+      "popularity": 0,
+      "keywordScore": 4,
+      "languageBonus": 0,
+      "matchedKeywords": [
+        "scheduling"
+      ],
+      "source": "journal:swevo",
+      "venue": "Swarm and Evolutionary Computation",
+      "publishedAt": "2026-12-27T20:30:00.000Z",
+      "fetchedAt": "2026-12-28T01:43:43.311Z",
+      "authors": [
+        "Tao Shi",
+        "Hui Ma",
+        "Gang Chen",
+        "+1"
+      ]
+    }
+  ],
+  "trending": [
+    {
+      "source": "qiita-trending",
+      "title": "エッジ向け日本語TTSが続々登場！M5Stack CoreP4Xでベンチマークしてみた",
+      "url": "https://qiita.com/nnn112358/items/71e3ecd63e416d475bf3",
+      "publishedAt": "2026-12-27T20:45:38+09:00",
+      "fetchedAt": "2026-12-28T01:42:38.178Z",
+      "popularity": 6,
+      "tags": [
+        "m5stack",
+        "esp32",
+        "esp32-p4x",
+        "音声合成",
+        "tts"
+      ],
+      "popularityRaw": 4
+    },
+    {
+      "source": "qiita-trending",
+      "title": "装飾画像のaltは空（alt=\"\"）なんじゃなかったの？",
+      "url": "https://qiita.com/ymrl/items/3e5eb0da55a3dfa0cc89",
+      "publishedAt": "2026-12-27T17:25:45+09:00",
+      "fetchedAt": "2026-12-28T01:42:38.178Z",
+      "popularity": 8,
+      "tags": [
+        "アクセシビリティ",
+        "html",
+        "デジタル庁デザインシステム"
+      ],
+      "popularityRaw": 7
+    },
+    {
+      "source": "qiita-trending",
+      "title": "【実務未経験・専門学生2回生】約3週間でAWS DOPに810点で一発合格！模試50〜60%台のまま受かった勉強法",
+      "url": "https://qiita.com/ayuton/items/45d0690ad8712fc37197",
+      "publishedAt": "2026-12-27T15:48:35+09:00",
+      "fetchedAt": "2026-12-28T01:42:38.178Z",
+      "popularity": 0,
+      "tags": [
+        "aws",
+        "aws認定試験",
+        "合格体験記",
+        "dop",
+        "devops"
+      ]
+    },
+    {
+      "source": "qiita-trending",
+      "title": "JEPA特集2025~2026",
+      "url": "https://qiita.com/sakai1250/items/106b0e2cc1b216effcc0",
+      "publishedAt": "2026-12-27T15:20:37+09:00",
+      "fetchedAt": "2026-12-28T01:42:38.178Z",
+      "popularity": 4,
+      "tags": [
+        "jepa",
+        "自己教師あり学習",
+        "世界モデル",
+        "深層学習",
+        "論文紹介"
+      ],
+      "popularityRaw": 2
+    },
+    {
+      "source": "qiita-trending",
+      "title": "「ありがとう」と「対話」でつくる心理的安全性 ― 受け止めると受け入れるは違う、現場リーダーの実践",
+      "url": "https://qiita.com/teppei19980914/items/77de60fa4e731ca9edf7",
+      "publishedAt": "2026-12-27T14:34:38+09:00",
+      "fetchedAt": "2026-12-28T01:42:38.178Z",
+      "popularity": 7,
+      "tags": [
+        "心理的安全性",
+        "心理的安全性のつくりかた",
+        "リーダーシップ",
+        "組織開発",
+        "コミュニケーション"
+      ],
+      "popularityRaw": 5
+    },
+    {
+      "source": "qiita-trending",
+      "title": "新卒2年目・独学のCISA合格体験記（2026年12月）",
+      "url": "https://qiita.com/Bibirina_hiyoko/items/1cd9ad6e4d0ffc6aa703",
+      "publishedAt": "2026-12-27T13:16:45+09:00",
+      "fetchedAt": "2026-12-28T01:42:38.178Z",
+      "popularity": 7,
+      "tags": [
+        "security",
+        "cisa"
+      ],
+      "popularityRaw": 5
+    },
+    {
+      "source": "qiita-trending",
+      "title": "みんな何かを作っているけど、誰も何も使っていない【個人開発】",
+      "url": "https://qiita.com/yangon/items/5dee7bc92749e8f714a1",
+      "publishedAt": "2026-12-27T10:25:29+09:00",
+      "fetchedAt": "2026-12-28T01:42:38.178Z",
+      "popularity": 19,
+      "tags": [
+        "個人開発",
+        "ai",
+        "生成ai",
+        "aiエージェント",
+        "claudecode"
+      ],
+      "popularityRaw": 41
+    },
+    {
+      "source": "qiita-trending",
+      "title": "【不合格体験記】Claude歴1週間のSEがCCAO-Fを受けたら594点だった",
+      "url": "https://qiita.com/Jnhk_8075/items/8ea6f7b5c723fdfa9f4b",
+      "publishedAt": "2026-12-27T10:01:28+09:00",
+      "fetchedAt": "2026-12-28T01:42:38.178Z",
+      "popularity": 0,
+      "tags": [
+        "claude",
+        "anthropic",
+        "生成ai",
+        "資格",
+        "ccao-f"
+      ]
+    },
+    {
+      "source": "qiita-trending",
+      "title": "「人が書きました」っていいよね",
+      "url": "https://qiita.com/jnchito/items/edf1fb6f687d9326f448",
+      "publishedAt": "2026-12-27T09:18:53+09:00",
+      "fetchedAt": "2026-12-28T01:42:38.178Z",
+      "popularity": 11,
+      "tags": [
+        "aiではなく人間が書いてます",
+        "人が書きました",
+        "手書き",
+        "技術記事を書く技術"
+      ],
+      "popularityRaw": 14
+    },
+    {
+      "source": "qiita-trending",
+      "title": "Terraform職人の夜明け：AI時代の設定漂移（ドリフト）を秒速検知・自動修復する実践アプローチ",
+      "url": "https://qiita.com/Maku-Inc/items/37e9a51d7b279730586c",
+      "publishedAt": "2026-12-27T07:11:50+09:00",
+      "fetchedAt": "2026-12-28T01:42:38.178Z",
+      "popularity": 0,
+      "tags": [
+        "aws",
+        "terraform",
+        "security",
+        "インフラストラクチャ",
+        "devsecops"
+      ]
+    },
+    {
+      "source": "qiita-trending",
+      "title": "AIに聞いたJavaScriptライブラリを本当にExcelに載せたら、シフト表が1.2秒で組み上がった話 ── お試しブック付き",
+      "url": "https://qiita.com/shu15511551/items/c0a36af075437d557714",
+      "publishedAt": "2026-12-27T01:18:26+09:00",
+      "fetchedAt": "2026-12-28T01:42:38.178Z",
+      "popularity": 4,
+      "tags": [
+        "excel",
+        "antigravity",
+        "aiエージェント",
+        "ai",
+        "claudecode"
+      ],
+      "popularityRaw": 2
+    },
+    {
+      "source": "qiita-trending",
+      "title": "SDLで2Dゲームを作るために必要なSDLのことを説明するぜ！",
+      "url": "https://qiita.com/kinako-omiso/items/ff088cfd5fa26132c2a4",
+      "publishedAt": "2026-12-27T01:12:46+09:00",
+      "fetchedAt": "2026-12-28T01:42:38.178Z",
+      "popularity": 5,
+      "tags": [
+        "c++",
+        "c",
+        "sdl3",
+        "opengl",
+        "ネイティブアプリ"
+      ],
+      "popularityRaw": 3
+    },
+    {
+      "source": "qiita-trending",
+      "title": "300億ベクトルを4つのAI機能に活かす ― FilevineのリーガルAI検索基盤とZilliz Cloud",
+      "url": "https://qiita.com/sphereSky/items/69bc328a7cc32fcedce2",
+      "publishedAt": "2026-12-27T00:51:00+09:00",
+      "fetchedAt": "2026-12-28T01:42:38.178Z",
+      "popularity": 5,
+      "tags": [
+        "milvus",
+        "生成ai",
+        "ベクトルデータベース",
+        "legaltech",
+        "検索"
+      ],
+      "popularityRaw": 3
+    },
+    {
+      "source": "qiita-trending",
+      "title": "2026年に買ってよかった技術書4選【ネットワークエンジニア編】",
+      "url": "https://qiita.com/Kimihusa_Abe/items/aeb18bad2b0bfb7ecfb3",
+      "publishedAt": "2026-12-26T23:12:17+09:00",
+      "fetchedAt": "2026-12-28T01:42:38.178Z",
+      "popularity": 7,
+      "tags": [
+        "技術書",
+        "network",
+        "ネットワークエンジニア",
+        "光通信",
+        "ipv6"
+      ],
+      "popularityRaw": 6
+    },
+    {
+      "source": "qiita-trending",
+      "title": "Ruby 4.1で発生する「プロを目指す人のためのRuby入門 改訂2版」との差異について",
+      "url": "https://qiita.com/jnchito/items/360dd0a1e5158eacbf4c",
+      "publishedAt": "2026-12-26T21:34:32+09:00",
+      "fetchedAt": "2026-12-28T01:42:38.178Z",
+      "popularity": 7,
+      "tags": [
+        "ruby",
+        "プロを目指す人のためのruby入門"
+      ],
+      "popularityRaw": 5
+    },
+    {
+      "source": "qiita-trending",
+      "title": "AIエージェントの検索は1回では終わらない ― Context EngineeringとMilvusによる検索基盤設計",
+      "url": "https://qiita.com/sphereSky/items/f98311394320b06f8d59",
+      "publishedAt": "2026-12-26T19:25:39+09:00",
+      "fetchedAt": "2026-12-28T01:42:38.178Z",
+      "popularity": 5,
+      "tags": [
+        "milvus",
+        "aiエージェント",
+        "contextengineering",
+        "rag",
+        "mcp"
+      ],
+      "popularityRaw": 3
+    },
+    {
+      "source": "qiita-trending",
+      "title": "Pythonの型を、そのままSQLiteへ。使いやすさと速度を追求する「NyanSQLite」",
+      "url": "https://qiita.com/harupython/items/b67ca3d60b20903794d2",
+      "publishedAt": "2026-12-26T18:08:02+09:00",
+      "fetchedAt": "2026-12-28T01:42:38.178Z",
+      "popularity": 0,
+      "tags": [
+        "python",
+        "sqlite",
+        "pydantic",
+        "個人開発",
+        "oss"
+      ]
+    },
+    {
+      "source": "qiita-trending",
+      "title": "Pythonの辞書のようにSQLiteを使いたい。個人開発から生まれた「NanaSQLite」",
+      "url": "https://qiita.com/harupython/items/f9cc922da165489ab49e",
+      "publishedAt": "2026-12-26T17:56:01+09:00",
+      "fetchedAt": "2026-12-28T01:42:38.178Z",
+      "popularity": 0,
+      "tags": [
+        "python",
+        "sqlite",
+        "個人開発",
+        "oss",
+        "database"
+      ]
+    },
+    {
+      "source": "qiita-trending",
+      "title": "【4つのシステム領域／4S】生産現場データ活用を業務フェーズや管理スパンで領域に分けてみた",
+      "url": "https://qiita.com/yoshi_iwt/items/8ebd3d3cfb014a964cee",
+      "publishedAt": "2026-12-26T17:07:54+09:00",
+      "fetchedAt": "2026-12-28T01:42:38.178Z",
+      "popularity": 3,
+      "tags": [
+        "生産現場",
+        "工場iot",
+        "製造dx",
+        "リアルタイムデータ処理",
+        "データ分析"
+      ],
+      "popularityRaw": 1
+    },
+    {
+      "source": "qiita-trending",
+      "title": "VSCodeユーザーのためのNeovim入門 第10回：Yaziでファイルを整理し、zipの圧縮と解凍も行う",
+      "url": "https://qiita.com/stat-infercraft/items/649f58727a24b5f25937",
+      "publishedAt": "2026-12-26T16:00:06+09:00",
+      "fetchedAt": "2026-12-28T01:42:38.178Z",
+      "popularity": 0,
+      "tags": [
+        "neovim",
+        "vim",
+        "vscode",
+        "yazi",
+        "生成ai"
+      ]
+    },
+    {
+      "source": "qiita-trending",
+      "title": "スライド原稿はClaude Codeに任せる｜構成案→原稿→想定問答の依頼文3点セット",
+      "url": "https://qiita.com/hiro_00_work/items/e8d691a9c5b8f9232a47",
+      "publishedAt": "2026-12-26T15:57:05+09:00",
+      "fetchedAt": "2026-12-28T01:42:38.178Z",
+      "popularity": 4,
+      "tags": [
+        "claudecode",
+        "ai",
+        "業務効率化",
+        "自動化"
+      ],
+      "popularityRaw": 2
+    },
+    {
+      "source": "qiita-trending",
+      "title": "2026年脆弱性報告の大幅増をデータで分析する",
+      "url": "https://qiita.com/tamura__246/items/b92c85e282d87f4a1392",
+      "publishedAt": "2026-12-26T15:27:57+09:00",
+      "fetchedAt": "2026-12-28T01:42:38.178Z",
+      "popularity": 8,
+      "tags": [
+        "脆弱性",
+        "java",
+        "データ分析",
+        "ai",
+        "生成ai"
+      ],
+      "popularityRaw": 7
+    },
+    {
+      "source": "qiita-trending",
+      "title": "サービス毎にドメインを分けるかどうか。",
+      "url": "https://qiita.com/xiaohei/items/0c6446eb17f21f143476",
+      "publishedAt": "2026-12-26T13:23:42+09:00",
+      "fetchedAt": "2026-12-28T01:42:38.178Z",
+      "popularity": 4,
+      "tags": [
+        "開発環境",
+        "開発日記"
+      ],
+      "popularityRaw": 2
+    },
+    {
+      "source": "qiita-trending",
+      "title": "Copilotクレジットの消費をPower Automateで毎日記録してPower BIで見える化する",
+      "url": "https://qiita.com/DaddyDaddy/items/427812264b8d718a9c93",
+      "publishedAt": "2026-12-26T13:12:01+09:00",
+      "fetchedAt": "2026-12-28T01:42:38.178Z",
+      "popularity": 5,
+      "tags": [
+        "powerautomate",
+        "powerbi",
+        "powerplatform",
+        "microsoftgraph",
+        "copilot"
+      ],
+      "popularityRaw": 3
+    },
+    {
+      "source": "qiita-trending",
+      "title": "攻め方を知ったら、守り方も覚える：はじめてのハッキングの基本",
+      "url": "https://qiita.com/maya-bot/items/5e0a85b15820e2375d85",
+      "publishedAt": "2026-12-26T12:06:43+09:00",
+      "fetchedAt": "2026-12-28T01:42:38.178Z",
+      "popularity": 6,
+      "tags": [
+        "security",
+        "初心者",
+        "owasp",
+        "ctf"
+      ],
+      "popularityRaw": 4
+    },
+    {
+      "source": "qiita-trending",
+      "title": "社内FAQの更新基盤に「microCMS × Dify」という組み合わせがハマりそう",
+      "url": "https://qiita.com/raptony/items/d93f508c1f208178ba84",
+      "publishedAt": "2026-12-26T11:48:45+09:00",
+      "fetchedAt": "2026-12-28T01:42:38.178Z",
+      "popularity": 7,
+      "tags": [
+        "microcms",
+        "dify",
+        "rag",
+        "llm",
+        "adventcalendar2026"
+      ],
+      "popularityRaw": 6
+    },
+    {
+      "source": "qiita-trending",
+      "title": "列名バラバラのExcelをpandasで統合し、重複集計と再処理を防ぐ実装",
+      "url": "https://qiita.com/takumi_engineer/items/d694dc46dd5c38ec6961",
+      "publishedAt": "2026-12-26T09:00:17+09:00",
+      "fetchedAt": "2026-12-28T01:42:38.178Z",
+      "popularity": 10,
+      "tags": [
+        "python",
+        "pandas",
+        "openpyxl",
+        "excel",
+        "sqlite"
+      ],
+      "popularityRaw": 12
+    },
+    {
+      "source": "qiita-trending",
+      "title": "AntigravityスマホアプリからCLIを操作する接続手順（CLI側・アプリ側）",
+      "url": "https://qiita.com/kawa-dev/items/ec591008f03f8ab7af90",
+      "publishedAt": "2026-12-26T07:53:53+09:00",
+      "fetchedAt": "2026-12-28T01:42:38.178Z",
+      "popularity": 3,
+      "tags": [
+        "antigravity",
+        "antigravitycli",
+        "gemini",
+        "cli"
+      ],
+      "popularityRaw": 1
+    },
+    {
+      "source": "qiita-trending",
+      "title": "AntigravityスマホアプリからCLIを操作する仕組み（常時接続デーモン）",
+      "url": "https://qiita.com/kawa-dev/items/6e9d133a92ba4335dbf7",
+      "publishedAt": "2026-12-26T07:52:58+09:00",
+      "fetchedAt": "2026-12-28T01:42:38.178Z",
+      "popularity": 3,
+      "tags": [
+        "antigravity",
+        "antigravitycli",
+        "gemini",
+        "cli"
+      ],
+      "popularityRaw": 1
+    },
+    {
+      "source": "qiita-trending",
+      "title": "15分で社内ネットワーク構成図を自動生成する手順（「自動発見」とトポロジー探索を使いこなす）",
+      "url": "https://qiita.com/twsnmp/items/65af2c578f4828eaedfe",
+      "publishedAt": "2026-12-26T05:32:43+09:00",
+      "fetchedAt": "2026-12-28T01:42:38.178Z",
+      "popularity": 11,
+      "tags": [
+        "ネットワーク監視",
+        "ひとり情シス",
+        "twsnmp",
+        "drawio",
+        "ネットワーク構成図"
+      ],
+      "popularityRaw": 14
+    },
+    {
+      "source": "zenn-trending",
+      "title": "さよならローカルCLI、Claude Projectsへようこそ",
+      "url": "https://zenn.dev/karamage/articles/0ef44d8437e7b7",
+      "publishedAt": "2026-12-26T17:42:17.362+09:00",
+      "fetchedAt": "2026-12-28T01:42:38.178Z",
+      "popularity": 35,
+      "tags": [],
+      "popularityRaw": 133
+    },
+    {
+      "source": "zenn-trending",
+      "title": "なぜ「全部E2Eにする」という考えにこれほど心を躍らされているのか",
+      "url": "https://zenn.dev/ubie_dev/articles/42b611fb439c4b",
+      "publishedAt": "2026-12-25T10:08:34.484+09:00",
+      "fetchedAt": "2026-12-28T01:42:38.178Z",
+      "popularity": 37,
+      "tags": [],
+      "popularityRaw": 155
+    },
+    {
+      "source": "zenn-trending",
+      "title": "ping はもう setuid されていないし、raw socket も使ってない",
+      "url": "https://zenn.dev/kariya_mitsuru/articles/7c3e9a51d0b264",
+      "publishedAt": "2026-12-27T16:43:48.608+09:00",
+      "fetchedAt": "2026-12-28T01:42:38.178Z",
+      "popularity": 23,
+      "tags": [],
+      "popularityRaw": 59
+    },
+    {
+      "source": "zenn-trending",
+      "title": "AI 時代のソフトウェアエンジニアの生き方と学び方",
+      "url": "https://zenn.dev/knowledgework/articles/5ac6eb1e8ad4b2",
+      "publishedAt": "2026-12-25T12:26:07.342+09:00",
+      "fetchedAt": "2026-12-28T01:42:38.178Z",
+      "popularity": 26,
+      "tags": [],
+      "popularityRaw": 77
+    },
+    {
+      "source": "zenn-trending",
+      "title": "デジタル庁デザインシステムを Claude に渡したら、色を名前で話せるようになった",
+      "url": "https://zenn.dev/gixo/articles/ai-digital-design-system",
+      "publishedAt": "2026-12-25T10:06:59.708+09:00",
+      "fetchedAt": "2026-12-28T01:42:38.178Z",
+      "popularity": 25,
+      "tags": [],
+      "popularityRaw": 69
+    },
+    {
+      "source": "zenn-trending",
+      "title": "暗黙知をAIで言語化する",
+      "url": "https://zenn.dev/mkj/articles/2a126f37f30b4a",
+      "publishedAt": "2026-12-24T00:00:06.502+09:00",
+      "fetchedAt": "2026-12-28T01:42:38.178Z",
+      "popularity": 32,
+      "tags": [],
+      "popularityRaw": 115
+    },
+    {
+      "source": "zenn-trending",
+      "title": "モンスト DB の Aurora 移行奮闘記",
+      "url": "https://zenn.dev/mixi/articles/3f3206091ff47f",
+      "publishedAt": "2026-12-25T16:01:38.890+09:00",
+      "fetchedAt": "2026-12-28T01:42:38.178Z",
+      "popularity": 24,
+      "tags": [],
+      "popularityRaw": 63
+    },
+    {
+      "source": "zenn-trending",
+      "title": "デザイナーとエンジニアは筋トレをしなさい",
+      "url": "https://zenn.dev/appleworld/articles/53a1b755ef810c",
+      "publishedAt": "2026-12-25T20:32:04.300+09:00",
+      "fetchedAt": "2026-12-28T01:42:38.178Z",
+      "popularity": 23,
+      "tags": [],
+      "popularityRaw": 61
+    },
+    {
+      "source": "zenn-trending",
+      "title": "さようならRails",
+      "url": "https://zenn.dev/iototaku/articles/deb065a8ddb58a",
+      "publishedAt": "2026-12-22T18:10:40.920+09:00",
+      "fetchedAt": "2026-12-28T01:42:38.178Z",
+      "popularity": 33,
+      "tags": [],
+      "popularityRaw": 124
+    },
+    {
+      "source": "zenn-trending",
+      "title": "ダークファクトリーを作るためのメンタルモデルと実装例",
+      "url": "https://zenn.dev/ito/articles/a1631a5b666a67",
+      "publishedAt": "2026-12-26T01:10:17.381+09:00",
+      "fetchedAt": "2026-12-28T01:42:38.178Z",
+      "popularity": 21,
+      "tags": [],
+      "popularityRaw": 50
+    },
+    {
+      "source": "zenn-trending",
+      "title": "CI/CD をコツコツ改善したら、半分の時間になった",
+      "url": "https://zenn.dev/my_vision/articles/2026-ci-improvement",
+      "publishedAt": "2026-12-25T16:41:16.917+09:00",
+      "fetchedAt": "2026-12-28T01:42:38.178Z",
+      "popularity": 22,
+      "tags": [],
+      "popularityRaw": 54
+    },
+    {
+      "source": "zenn-trending",
+      "title": "2026年末、AI コーディング環境の現在地",
+      "url": "https://zenn.dev/route06/articles/ada3490bde22a4",
+      "publishedAt": "2026-12-24T11:23:26.127+09:00",
+      "fetchedAt": "2026-12-28T01:42:38.178Z",
+      "popularity": 27,
+      "tags": [],
+      "popularityRaw": 81
+    },
+    {
+      "source": "zenn-trending",
+      "title": "マネージャーからプレイヤーに転生した僕が、2027 年に向けて押さえておきたい Google Cloud の 4 つの技術領域",
+      "url": "https://zenn.dev/google_cloud_jp/articles/82a7572741c218",
+      "publishedAt": "2026-12-25T18:26:38.248+09:00",
+      "fetchedAt": "2026-12-28T01:42:38.178Z",
+      "popularity": 14,
+      "tags": [],
+      "popularityRaw": 22
+    },
+    {
+      "source": "zenn-trending",
+      "title": "パスキーだから安全だとは思うなよ",
+      "url": "https://zenn.dev/ncdc/articles/ba2ef5c7d6edbf",
+      "publishedAt": "2026-12-27T18:00:08.070+09:00",
+      "fetchedAt": "2026-12-28T01:42:38.178Z",
+      "popularity": 11,
+      "tags": [],
+      "popularityRaw": 14
+    },
+    {
+      "source": "zenn-trending",
+      "title": "Claude Projectがアップデートされたので、改めて入門してみた：概要と使い方",
+      "url": "https://zenn.dev/gemcook/articles/claude-projects-intro",
+      "publishedAt": "2026-12-25T11:21:41.821+09:00",
+      "fetchedAt": "2026-12-28T01:42:38.178Z",
+      "popularity": 22,
+      "tags": [],
+      "popularityRaw": 53
+    },
+    {
+      "source": "zenn-trending",
+      "title": "ISTQB の AI 試験はいいぞ。2つの AI 系の試験に合格してみました",
+      "url": "https://zenn.dev/bun913/articles/8445f7db219f2f",
+      "publishedAt": "2026-12-26T17:05:24.680+09:00",
+      "fetchedAt": "2026-12-28T01:42:38.178Z",
+      "popularity": 11,
+      "tags": [],
+      "popularityRaw": 14
+    },
+    {
+      "source": "zenn-trending",
+      "title": "投資界隈の「逆神」を数理モデルで考えてみた",
+      "url": "https://zenn.dev/ageonsen/articles/d1a97a62989d29",
+      "publishedAt": "2026-12-27T11:55:35.814+09:00",
+      "fetchedAt": "2026-12-28T01:42:38.178Z",
+      "popularity": 6,
+      "tags": [],
+      "popularityRaw": 4
+    },
+    {
+      "source": "zenn-trending",
+      "title": "社内でローカルLLMを構築して使ってみた話",
+      "url": "https://zenn.dev/genda_jp/articles/fbf3d38427d8cc",
+      "publishedAt": "2026-12-24T11:39:11.392+09:00",
+      "fetchedAt": "2026-12-28T01:42:38.178Z",
+      "popularity": 21,
+      "tags": [],
+      "popularityRaw": 50
+    },
+    {
+      "source": "zenn-trending",
+      "title": "RTX4090で日本語LLMはフルスクラッチできるのか",
+      "url": "https://zenn.dev/kiakiraki/articles/4f2592ebe1c6bc",
+      "publishedAt": "2026-12-27T16:41:58.059+09:00",
+      "fetchedAt": "2026-12-28T01:42:38.178Z",
+      "popularity": 7,
+      "tags": [],
+      "popularityRaw": 5
+    },
+    {
+      "source": "zenn-trending",
+      "title": "AI時代のエンジニアのキャリアを考える: 計算をやめた人間は、何をするようになったか",
+      "url": "https://zenn.dev/deepgroove_blog/articles/89eb867105ef99",
+      "publishedAt": "2026-12-25T14:23:37.860+09:00",
+      "fetchedAt": "2026-12-28T01:42:38.178Z",
+      "popularity": 20,
+      "tags": [],
+      "popularityRaw": 45
+    },
+    {
+      "source": "zenn-trending",
+      "title": "「脱React Native」の時代に、あえてネイティブアプリをReact Nativeで全部書き直した",
+      "url": "https://zenn.dev/tellernovel_inc/articles/native-to-react-native",
+      "publishedAt": "2026-12-25T13:05:26.646+09:00",
+      "fetchedAt": "2026-12-28T01:42:38.178Z",
+      "popularity": 12,
+      "tags": [],
+      "popularityRaw": 17
+    },
+    {
+      "source": "zenn-trending",
+      "title": "AI駆動開発 CIとE2Eがボトルネックになったので、E2E Analyzerを作った",
+      "url": "https://zenn.dev/egu777/articles/why-i-built-e2e-analyzer",
+      "publishedAt": "2026-12-26T13:51:07.011+09:00",
+      "fetchedAt": "2026-12-28T01:42:38.178Z",
+      "popularity": 11,
+      "tags": [],
+      "popularityRaw": 13
+    },
+    {
+      "source": "zenn-trending",
+      "title": "AIで作業量の差がつかなくなった今、エンジニアに何を期待するか - 開発部のグレード定義を作り直した話 -",
+      "url": "https://zenn.dev/hacobell_dev/articles/3f6717aeae29e3",
+      "publishedAt": "2026-12-25T09:01:27.760+09:00",
+      "fetchedAt": "2026-12-28T01:42:38.178Z",
+      "popularity": 17,
+      "tags": [],
+      "popularityRaw": 31
+    },
+    {
+      "source": "zenn-trending",
+      "title": "データ構造とメモリ表現によるSwiftコードの最適化",
+      "url": "https://zenn.dev/iceman/articles/e4385f9f1bd5a1",
+      "publishedAt": "2026-12-28T00:22:38.577+09:00",
+      "fetchedAt": "2026-12-28T01:42:38.178Z",
+      "popularity": 7,
+      "tags": [],
+      "popularityRaw": 5
+    },
+    {
+      "source": "zenn-trending",
+      "title": "年末年始に Amplify Gen 3 で Web アプリを作り、Amplify Your Ideas に応募してみないか",
+      "url": "https://zenn.dev/aws_japan/articles/00cfbf686687dd",
+      "publishedAt": "2026-12-27T08:14:18.787+09:00",
+      "fetchedAt": "2026-12-28T01:42:38.178Z",
+      "popularity": 9,
+      "tags": [],
+      "popularityRaw": 9
+    },
+    {
+      "source": "zenn-trending",
+      "title": "Go 1.28 で答えが変わる、小さな変更の詰め合わせ",
+      "url": "https://zenn.dev/mattn/articles/162d0bfd272384",
+      "publishedAt": "2026-12-25T00:00:06.165+09:00",
+      "fetchedAt": "2026-12-28T01:42:38.178Z",
+      "popularity": 15,
+      "tags": [],
+      "popularityRaw": 26
+    },
+    {
+      "source": "zenn-trending",
+      "title": "Cloudflare の GraphQL がエラーなしで空を返し、1日の PV を 1000 で上書きした",
+      "url": "https://zenn.dev/sutokei/articles/rum-graphql-empty-answers",
+      "publishedAt": "2026-12-28T08:00:06.244+09:00",
+      "fetchedAt": "2026-12-28T01:42:38.178Z",
+      "popularity": 0,
+      "tags": []
+    },
+    {
+      "source": "zenn-trending",
+      "title": "AWSのIAMロールとGoogle Cloudのサービスアカウントは何が同じで何が違うのか",
+      "url": "https://zenn.dev/edash_tech_blog/articles/f9a8bd9302b03a",
+      "publishedAt": "2026-12-28T08:00:05.802+09:00",
+      "fetchedAt": "2026-12-28T01:42:38.178Z",
+      "popularity": 4,
+      "tags": [],
+      "popularityRaw": 2
+    },
+    {
+      "source": "zenn-trending",
+      "title": "2026年の振り返り",
+      "url": "https://zenn.dev/prozolic/articles/235aa564beb99c",
+      "publishedAt": "2026-12-27T23:27:47.551+09:00",
+      "fetchedAt": "2026-12-28T01:42:38.178Z",
+      "popularity": 4,
+      "tags": [],
+      "popularityRaw": 2
+    },
+    {
+      "source": "zenn-trending",
+      "title": "検索成功後に消える条件：行政FAQで検証するRAG回答の忠実性",
+      "url": "https://zenn.dev/nyondev/articles/govbot-faq-combined",
+      "publishedAt": "2026-12-28T01:40:43.746+09:00",
+      "fetchedAt": "2026-12-28T01:42:38.178Z",
+      "popularity": 0,
+      "tags": []
+    },
+    {
+      "source": "hn-trending",
+      "title": "“I can't give you that tokenizer”",
+      "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+      "publishedAt": "2026-12-21T23:34:20.000Z",
+      "fetchedAt": "2026-12-28T01:42:38.178Z",
+      "popularity": 15,
+      "tags": [],
+      "popularityRaw": 2926
+    },
+    {
+      "source": "hn-trending",
+      "title": "Open-source AI backers are organizing for a Washington fight",
+      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "publishedAt": "2026-12-23T19:17:45.000Z",
+      "fetchedAt": "2026-12-28T01:42:38.178Z",
+      "popularity": 15,
+      "tags": [],
+      "popularityRaw": 2004
+    },
+    {
+      "source": "hn-trending",
+      "title": "Tell HN: Everyone is building something and no one is using anything",
+      "url": "https://news.ycombinator.com/item?id=51061881",
+      "publishedAt": "2026-12-26T15:10:46.000Z",
+      "fetchedAt": "2026-12-28T01:42:38.178Z",
+      "popularity": 15,
+      "tags": [],
+      "popularityRaw": 1828
+    },
+    {
+      "source": "hn-trending",
+      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+      "publishedAt": "2026-12-22T06:05:14.000Z",
+      "fetchedAt": "2026-12-28T01:42:38.178Z",
+      "popularity": 15,
+      "tags": [],
+      "popularityRaw": 1774
+    },
+    {
+      "source": "hn-trending",
+      "title": "Starship Caught",
+      "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+      "publishedAt": "2026-12-22T19:46:26.000Z",
+      "fetchedAt": "2026-12-28T01:42:38.178Z",
+      "popularity": 15,
+      "tags": [],
+      "popularityRaw": 1710
+    },
+    {
+      "source": "hn-trending",
+      "title": "Tell HN: Claude is stopping my everything",
+      "url": "https://news.ycombinator.com/item?id=51019938",
+      "publishedAt": "2026-12-23T08:07:08.000Z",
+      "fetchedAt": "2026-12-28T01:42:38.178Z",
+      "popularity": 15,
+      "tags": [],
+      "popularityRaw": 1649
+    },
+    {
+      "source": "hn-trending",
+      "title": "Tell HN: Merry Christmas",
+      "url": "https://news.ycombinator.com/item?id=51039205",
+      "publishedAt": "2026-12-24T15:58:26.000Z",
+      "fetchedAt": "2026-12-28T01:42:38.178Z",
+      "popularity": 15,
+      "tags": [],
+      "popularityRaw": 1645
+    },
+    {
+      "source": "hn-trending",
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "publishedAt": "2026-12-22T15:58:09.000Z",
+      "fetchedAt": "2026-12-28T01:42:38.178Z",
+      "popularity": 15,
+      "tags": [],
+      "popularityRaw": 1595
+    },
+    {
+      "source": "hn-trending",
+      "title": "Opus had silently removed full protein sequences from our mutation SFT data",
+      "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
+      "publishedAt": "2026-12-25T05:34:38.000Z",
+      "fetchedAt": "2026-12-28T01:42:38.178Z",
+      "popularity": 15,
+      "tags": [],
+      "popularityRaw": 1555
+    },
+    {
+      "source": "hn-trending",
+      "title": "Shellvetica",
+      "url": "https://eieio.games/shellvetica/",
+      "publishedAt": "2026-12-23T17:13:48.000Z",
+      "fetchedAt": "2026-12-28T01:42:38.178Z",
+      "popularity": 15,
+      "tags": [],
+      "popularityRaw": 1488
+    },
+    {
+      "source": "hn-trending",
+      "title": "Ask HN: Where did you move to from Claude Code",
+      "url": "https://news.ycombinator.com/item?id=51002896",
+      "publishedAt": "2026-12-22T07:21:28.000Z",
+      "fetchedAt": "2026-12-28T01:42:38.178Z",
+      "popularity": 15,
+      "tags": [],
+      "popularityRaw": 1417
+    },
+    {
+      "source": "hn-trending",
+      "title": "Freenet 1.0",
+      "url": "https://freenet.org/about/news/freenet-1-0/",
+      "publishedAt": "2026-12-25T18:01:56.000Z",
+      "fetchedAt": "2026-12-28T01:42:38.178Z",
+      "popularity": 15,
+      "tags": [],
+      "popularityRaw": 1408
+    },
+    {
+      "source": "hn-trending",
+      "title": "Getting Started with Open Models",
+      "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+      "publishedAt": "2026-12-21T14:59:51.000Z",
+      "fetchedAt": "2026-12-28T01:42:38.178Z",
+      "popularity": 15,
+      "tags": [],
+      "popularityRaw": 1405
+    },
+    {
+      "source": "hn-trending",
+      "title": "Not a great way for paying back what you learned from others",
+      "url": "https://twitter.com/arthurmensch/status/2134902728568774739",
+      "publishedAt": "2026-12-21T09:32:34.000Z",
+      "fetchedAt": "2026-12-28T01:42:38.178Z",
+      "popularity": 15,
+      "tags": [],
+      "popularityRaw": 1376
+    },
+    {
+      "source": "hn-trending",
+      "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+      "url": "https://news.ycombinator.com/item?id=51004044",
+      "publishedAt": "2026-12-22T09:36:14.000Z",
+      "fetchedAt": "2026-12-28T01:42:38.178Z",
+      "popularity": 15,
+      "tags": [],
+      "popularityRaw": 1333
+    },
+    {
+      "source": "hn-trending",
+      "title": "I'm canceling my Anthropic Max subscription",
+      "url": "https://news.ycombinator.com/item?id=51002983",
+      "publishedAt": "2026-12-22T07:34:38.000Z",
+      "fetchedAt": "2026-12-28T01:42:38.178Z",
+      "popularity": 15,
+      "tags": [],
+      "popularityRaw": 1314
+    },
+    {
+      "source": "hn-trending",
+      "title": "Opus 5.6 and Sonnet 5.6",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "publishedAt": "2026-12-21T19:36:02.000Z",
+      "fetchedAt": "2026-12-28T01:42:38.178Z",
+      "popularity": 15,
+      "tags": [],
+      "popularityRaw": 1293
+    },
+    {
+      "source": "hn-trending",
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "publishedAt": "2026-12-24T11:33:09.000Z",
+      "fetchedAt": "2026-12-28T01:42:38.178Z",
+      "popularity": 15,
+      "tags": [],
+      "popularityRaw": 1285
+    },
+    {
+      "source": "hn-trending",
+      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+      "publishedAt": "2026-12-22T02:18:16.000Z",
+      "fetchedAt": "2026-12-28T01:42:38.178Z",
+      "popularity": 15,
+      "tags": [],
+      "popularityRaw": 1244
+    },
+    {
+      "source": "hn-trending",
+      "title": "Judge bans Meta glasses in the Netherlands",
+      "url": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
+      "publishedAt": "2026-12-24T11:35:41.000Z",
+      "fetchedAt": "2026-12-28T01:42:38.178Z",
+      "popularity": 15,
+      "tags": [],
+      "popularityRaw": 1218
+    },
+    {
+      "source": "hn-trending",
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "publishedAt": "2026-12-26T16:19:19.000Z",
+      "fetchedAt": "2026-12-28T01:42:38.178Z",
+      "popularity": 15,
+      "tags": [],
+      "popularityRaw": 1171
+    },
+    {
+      "source": "hn-trending",
+      "title": "Tell HN: Upvote interesting stories on /newest",
+      "url": "https://news.ycombinator.com/item?id=51008888",
+      "publishedAt": "2026-12-22T16:16:01.000Z",
+      "fetchedAt": "2026-12-28T01:42:38.178Z",
+      "popularity": 15,
+      "tags": [],
+      "popularityRaw": 1063
+    },
+    {
+      "source": "hn-trending",
+      "title": "Pulling up the ladder, locking down the future",
+      "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+      "publishedAt": "2026-12-27T15:02:38.000Z",
+      "fetchedAt": "2026-12-28T01:42:38.178Z",
+      "popularity": 15,
+      "tags": [],
+      "popularityRaw": 1044
+    },
+    {
+      "source": "hn-trending",
+      "title": "End of an Era",
+      "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+      "publishedAt": "2026-12-25T21:29:57.000Z",
+      "fetchedAt": "2026-12-28T01:42:38.178Z",
+      "popularity": 15,
+      "tags": [],
+      "popularityRaw": 1030
+    },
+    {
+      "source": "hn-trending",
+      "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+      "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+      "publishedAt": "2026-12-24T11:23:22.000Z",
+      "fetchedAt": "2026-12-28T01:42:38.178Z",
+      "popularity": 15,
+      "tags": [],
+      "popularityRaw": 1009
+    },
+    {
+      "source": "hn-trending",
+      "title": "Upload your agent logs to accelerate open-source LLM research",
+      "url": "https://commontraces.org/",
+      "publishedAt": "2026-12-21T19:52:37.000Z",
+      "fetchedAt": "2026-12-28T01:42:38.178Z",
+      "popularity": 15,
+      "tags": [],
+      "popularityRaw": 947
+    },
+    {
+      "source": "hn-trending",
+      "title": "We are entering the software singularity",
+      "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+      "publishedAt": "2026-12-22T00:22:44.000Z",
+      "fetchedAt": "2026-12-28T01:42:38.178Z",
+      "popularity": 15,
+      "tags": [],
+      "popularityRaw": 941
+    },
+    {
+      "source": "hn-trending",
+      "title": "Kimi K3.2 Flash",
+      "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "publishedAt": "2026-12-22T02:10:43.000Z",
+      "fetchedAt": "2026-12-28T01:42:38.178Z",
+      "popularity": 15,
+      "tags": [],
+      "popularityRaw": 937
+    },
+    {
+      "source": "hn-trending",
+      "title": "Clint Eastwood has died",
+      "url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
+      "publishedAt": "2026-12-23T01:42:43.000Z",
+      "fetchedAt": "2026-12-28T01:42:38.178Z",
+      "popularity": 15,
+      "tags": [],
+      "popularityRaw": 931
+    },
+    {
+      "source": "hn-trending",
+      "title": "I hope Anthropic don’t bring an end to our luck",
+      "url": "https://simmsreeve.com/blog/lucky/",
+      "publishedAt": "2026-12-21T14:47:45.000Z",
+      "fetchedAt": "2026-12-28T01:42:38.178Z",
+      "popularity": 15,
+      "tags": [],
+      "popularityRaw": 921
+    }
+  ]
+}
