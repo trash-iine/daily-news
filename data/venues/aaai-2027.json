@@ -4,7 +4,7 @@
   "year": 2027,
   "name": "AAAI 2027",
   "createdOn": "2026-12-09",
-  "updatedAt": "2026-12-30T02:22:58.378Z",
+  "updatedAt": "2026-12-31T02:02:11.781Z",
   "papers": [
     {
       "title": "NeuralSkeleton: Generative Skeleton Prediction for Heuristic Rectilinear Steiner Minimum Arborescence Construction",
@@ -191,6 +191,28 @@
         "method": "提案手法のFAPOは、実行可能なサンプルと実行不可能なサンプルを別々のアドバンテージチャネルに分け、実行可能な解に正のアドバンテージを、実行不可能な解に負のアドバンテージを割り当てます。これにより、誤った更新を防ぎ、解の質を向上させることができます。",
         "result": "FAPOは、5つのNP困難な組合最適化問題において、全てのテストセットで100%の実行可能性を達成し、競争力のある目的関数の質を維持しました。",
         "topic": "組合最適化におけるフィージビリティ（実行可能性）を考慮したポリシー最適化手法の提案"
+      }
+    },
+    {
+      "title": "Online Learning of Reliable Shortest Paths: A Combinatorial Bandit Approach",
+      "authors": [
+        "Hins Hu",
+        "Samitha Samaranayake",
+        "Hongyi Jiang"
+      ],
+      "arxivId": "2612.46123",
+      "arxivFoundOn": "2026-12-31",
+      "score": 23,
+      "matchedKeywords": [
+        "optimization"
+      ],
+      "via": "arxiv-comment",
+      "summary": "**技術と問題** リスクを考慮した最短経路問題におけるマルチアームバンディット (MAB) アルゴリズムの適用\n\n**問題** 実世界のアプリケーションでは、期待される経路コストの最小化だけでなく、エッジコストの変動を考慮する必要がある。これにより、信頼性のあるパフォーマンスが求められる。\n\n**手法** 本研究では、経路の平均と標準偏差を線形結合したリスク認識目的に基づくオンライン学習を行い、Lower Confidence Bound (LCB) アルゴリズムであるReliable-LCBを提案する。この手法は、経路の変動性に基づく信頼性のギャップを特定し、リスク回避パラメータを考慮に入れることで問題に対処する。\n\n**結果** Reliable-LCBは、名目バンディットアルゴリズムと比較して、著しく低い条件付きバリュー・アット・リスク (CVaR) を持つ経路を一貫して特定することが実験で示された。",
+      "summaryStruct": {
+        "problem": "実世界のアプリケーションでは、期待される経路コストの最小化だけでなく、エッジコストの変動を考慮する必要がある。これにより、信頼性のあるパフォーマンスが求められる。",
+        "method": "本研究では、経路の平均と標準偏差を線形結合したリスク認識目的に基づくオンライン学習を行い、Lower Confidence Bound (LCB) アルゴリズムであるReliable-LCBを提案する。この手法は、経路の変動性に基づく信頼性のギャップを特定し、リスク回避パラメータを考慮に入れることで問題に対処する。",
+        "result": "Reliable-LCBは、名目バンディットアルゴリズムと比較して、著しく低い条件付きバリュー・アット・リスク (CVaR) を持つ経路を一貫して特定することが実験で示された。",
+        "topic": "リスクを考慮した最短経路問題におけるマルチアームバンディット (MAB) アルゴリズムの適用"
       }
     }
   ],
